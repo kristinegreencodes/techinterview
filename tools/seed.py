@@ -151,7 +151,7 @@ course("it-resume", "IT Resume & LinkedIn", "Resume & Job Search", "Get the inte
 
 course("job-search", "Finding Tech Jobs", "Resume & Job Search", "Apply smarter",
        "Where to look, how to apply, and how to network your way into your first tech job.",
-       [("How to get your first IT job", "how to get your first IT job"),
+       [("How to get your first IT job", "how I got my first IT job"),
         ("Where to find remote IT jobs", "where to find remote IT jobs"),
         ("Networking and LinkedIn outreach", "how to network for a job on linkedin"),
         ("Recruiters and staffing agencies in IT", "IT staffing agency recruiter tips"),
