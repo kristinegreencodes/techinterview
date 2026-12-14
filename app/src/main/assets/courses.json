@@ -1,0 +1,3937 @@
+{
+ "generated": "2026-12-14",
+ "categories": [
+  "Help Desk & IT Support",
+  "Tech Interviews",
+  "HR & Behavioral",
+  "Cybersecurity Careers",
+  "Resume & Job Search",
+  "Mock Interviews"
+ ],
+ "courses": [
+  {
+   "id": "helpdesk-qa",
+   "name": "Help Desk Interview Questions",
+   "category": "Help Desk & IT Support",
+   "cert": "Help desk / Tier 1",
+   "description": "The questions help desk and IT support interviewers ask most, with example answers from people who hire for these roles.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Top help desk interview questions",
+     "query": "help desk interview questions and answers",
+     "videos": [
+      {
+       "id": "ZzKScjVOnpg",
+       "title": "Top Desktop Support and Help Desk Interview Questions and Answers Complete Package",
+       "channel": "cobuman",
+       "duration": 1223,
+       "views": 661915
+      },
+      {
+       "id": "YxQD_7eIBas",
+       "title": "Best 40 Help Desk and Desktop Support Interview Questions and Answers",
+       "channel": "SkillsBuild Security",
+       "duration": 1432,
+       "views": 333971
+      },
+      {
+       "id": "UE4MomFaUqI",
+       "title": "TOP 70 TECH SUPPORT Interview Questions & Answers, Help Desk, Desktop Support, Net Admin, Sys Admin.",
+       "channel": "cobuman",
+       "duration": 3257,
+       "views": 254235
+      },
+      {
+       "id": "iWrloop_NHs",
+       "title": "TOP 40 HELP DESK INTERVIEW QUESTION AND ANSWERS",
+       "channel": "cobuman",
+       "duration": 2926,
+       "views": 226479
+      },
+      {
+       "id": "2ZbFQr1I2I8",
+       "title": "IT HELP DESK Interview Questions & Answers! (How to PASS an IT HELP DESK SUPPORT Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 991,
+       "views": 90045
+      },
+      {
+       "id": "QI-78Jyt940",
+       "title": "Top 20 Desktop Support and Help Desk Interview Questions with Answers Complete Guide",
+       "channel": "cobuman",
+       "duration": 668,
+       "views": 41997
+      }
+     ]
+    },
+    {
+     "name": "IT support interview questions",
+     "query": "IT support interview questions and answers",
+     "videos": [
+      {
+       "id": "Tw8fLnF4UNM",
+       "title": "IT SUPPORT Interview Questions and ANSWERS! (How to PASS an IT Technical Support Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 601,
+       "views": 342536
+      },
+      {
+       "id": "AIwx1vZUE9c",
+       "title": "40 IT Tech Support Interview Question And Answers, Sys Admin + Light Networking",
+       "channel": "cobuman",
+       "duration": 947,
+       "views": 330270
+      },
+      {
+       "id": "YEydEK_PBGU",
+       "title": "IT Support Interview Questions and Answers for 2026",
+       "channel": "CareerGuide",
+       "duration": 935,
+       "views": 86755
+      },
+      {
+       "id": "WwYwQyTOiOk",
+       "title": "IT Helpdesk Interview Questions and Answers (2026) – Get Hired With No Experience",
+       "channel": "Jake's Tech",
+       "duration": 273,
+       "views": 189481
+      },
+      {
+       "id": "Yvdf8jAqLn4",
+       "title": "IT Support Specialist Interview Questions & Answers | How to Pass an IT Support Interview",
+       "channel": "CareerGuide",
+       "duration": 939,
+       "views": 30463
+      },
+      {
+       "id": "eJ9vq9mXI5w",
+       "title": "IT Support Interview Questions and Answers",
+       "channel": "Learn True English",
+       "duration": 187,
+       "views": 9704
+      }
+     ]
+    },
+    {
+     "name": "Desktop support interview",
+     "query": "desktop support interview questions and answers",
+     "videos": [
+      {
+       "id": "Eu8D8yZX7oM",
+       "title": "Top 20 Desktop Support Interview Questions and Answers, + Help Desk Training, Ace the Interview.",
+       "channel": "cobuman",
+       "duration": 1502,
+       "views": 160298
+      },
+      {
+       "id": "Kvdltc9mTtU",
+       "title": "Desktop Support Engineer Interview Questions and Answers | Desktop Support Interview Questions 2023",
+       "channel": "IT wale baba ",
+       "duration": 1163,
+       "views": 86418
+      },
+      {
+       "id": "d8Nv8XW6Jo4",
+       "title": "Top 20 Desktop Support Interview Questions and Answers for 2025",
+       "channel": "cobuman",
+       "duration": 618,
+       "views": 68103
+      },
+      {
+       "id": "T6PorFP7H-Y",
+       "title": "DESKTOP SUPPORT Interview Questions & ANSWERS! (Desktop Support Engineer, Analyst, and Technician!)",
+       "channel": "CareerVidz",
+       "duration": 928,
+       "views": 56163
+      },
+      {
+       "id": "d_D2IHUxKV8",
+       "title": "Desktop Support Engineer Interview Questions and Answers",
+       "channel": "Learn True English",
+       "duration": 389,
+       "views": 10272
+      },
+      {
+       "id": "3WXgvN8cvZs",
+       "title": "Desktop Support Interview Questions and Answers for 2026",
+       "channel": "CareerGuide",
+       "duration": 1118,
+       "views": 8683
+      }
+     ]
+    },
+    {
+     "name": "Service desk analyst interview",
+     "query": "service desk analyst interview questions",
+     "videos": [
+      {
+       "id": "PjELrp2G9LI",
+       "title": "SERVICE DESK INTERVIEW QUESTIONS & ANSWERS! (Service Desk Analyst, Help Desk & IT Service Desk Jobs)",
+       "channel": "CareerVidz",
+       "duration": 568,
+       "views": 282934
+      },
+      {
+       "id": "9QEsHkxTdFo",
+       "title": "SERVICE DESK ANALYST | Frequently Asked Questions | Interview Experience",
+       "channel": "Developer",
+       "duration": 559,
+       "views": 13438
+      },
+      {
+       "id": "jxbmvYU826k",
+       "title": "SERVICE DESK ANALYST INTERVIEW QUESTIONS & ANSWERS! (Suitable for ALL Service Desk Job Interviews!)",
+       "channel": "How2Become",
+       "duration": 705,
+       "views": 12175
+      },
+      {
+       "id": "HV1mIZgYow8",
+       "title": "Service Desk Analyst Interview Questions and Answers for 2026",
+       "channel": "CareerGuide",
+       "duration": 908,
+       "views": 11819
+      },
+      {
+       "id": "rSiDMHLKyyA",
+       "title": "Service Desk Interview Questions and Answers for 2026",
+       "channel": "CareerGuide",
+       "duration": 1069,
+       "views": 15541
+      },
+      {
+       "id": "oDW5D2S_xog",
+       "title": "7 Real IT Help Desk Interview Questions I Ask as a Hiring Manager",
+       "channel": "IT Edge Network",
+       "duration": 296,
+       "views": 35889
+      }
+     ]
+    },
+    {
+     "name": "Help desk interview tips",
+     "query": "help desk interview tips how to pass",
+     "videos": [
+      {
+       "id": "WEkOXNFiNvI",
+       "title": "HELP DESK Interview Questions & Answers! (How to PASS a Help Desk or Desktop Support job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 924,
+       "views": 141029
+      },
+      {
+       "id": "omIJhvUMOcM",
+       "title": "HELP DESK Interview Questions & Answers 2026-2027 | PASS YOUR INTERVIEW",
+       "channel": "CareerCrawlers",
+       "duration": 2364,
+       "views": 4181
+      },
+      {
+       "id": "alleTCBUj9o",
+       "title": "Entry Level I.T. Interview Tips",
+       "channel": "IT Career Questions",
+       "duration": 349,
+       "views": 84110
+      },
+      {
+       "id": "ODnJtECzc8M",
+       "title": "IT: Top 10 Help Desk Interview Questions & Answers",
+       "channel": "Kevtech IT Support",
+       "duration": 1243,
+       "views": 3483
+      },
+      {
+       "id": "EW7IMfWnB08",
+       "title": "Help Desk Technician Interview Questions and Answers (How to PASS IT Support Interviews)",
+       "channel": "How2Become",
+       "duration": 691,
+       "views": 2656
+      },
+      {
+       "id": "0QJOWjD-fNU",
+       "title": "How to Answer Entry Level Help Desk Interview Questions and Ace the Interview, free study guide",
+       "channel": "cobuman",
+       "duration": 488,
+       "views": 9365
+      }
+     ]
+    },
+    {
+     "name": "Entry level IT interview with no experience",
+     "query": "entry level IT interview no experience tips",
+     "videos": [
+      {
+       "id": "YFlxRB-bSkg",
+       "title": "Initial Call Center Interview Simulation | No Experience, Undergraduate",
+       "channel": "Kwestyon",
+       "duration": 489,
+       "views": 672848
+      },
+      {
+       "id": "Jit_n0crbOc",
+       "title": "7 FIRST JOB INTERVIEW TIPS! (How to Pass a Job Interview with NO EXPERIENCE!)",
+       "channel": "CareerVidz",
+       "duration": 434,
+       "views": 241852
+      },
+      {
+       "id": "noyzqKmrBt0",
+       "title": "10 Common I.T. Helpdesk Interview Questions for Entry Level and Systems Support Positions",
+       "channel": "Gadgetools Unlimited",
+       "duration": 964,
+       "views": 113343
+      },
+      {
+       "id": "MX3l8kQAw7Y",
+       "title": "HOW TO ANSWER INTERVIEW QUESTIONS WITH NO EXPERIENCE! (Pass your JOB INTERVIEW with 100%!)",
+       "channel": "CareerVidz",
+       "duration": 777,
+       "views": 61685
+      },
+      {
+       "id": "8YGPFYXKrm4",
+       "title": "How I’d Get an IT Job in 2026 (No Experience, No Hype)",
+       "channel": "IT Edge Network",
+       "duration": 577,
+       "views": 28183
+      },
+      {
+       "id": "WVh6nouCOwU",
+       "title": "Entry-Level IT Interview Questions That Actually Get You Hired in 2026",
+       "channel": "IT Edge Network",
+       "duration": 536,
+       "views": 5831
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "helpdesk-tech",
+   "name": "Technical Questions They Ask",
+   "category": "Help Desk & IT Support",
+   "cert": "Know the basics",
+   "description": "The technical topics help desk interviews test: Active Directory, DNS/DHCP, networking basics, Windows and Microsoft 365 troubleshooting, ticketing.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Active Directory for help desk",
+     "query": "active directory explained help desk password reset",
+     "videos": [
+      {
+       "id": "UnWi79OfTS4",
+       "title": "Help Desk Tier1 Active Directory User Account Unlock and reset password",
+       "channel": "cobuman",
+       "duration": 459,
+       "views": 252711
+      },
+      {
+       "id": "sI9pbhasVSA",
+       "title": "🔥 Active Directory Training for Beginners | Help Desk and Technical Support",
+       "channel": "SkillsBuild Security",
+       "duration": 1558,
+       "views": 411960
+      },
+      {
+       "id": "KMrUwKp3IXU",
+       "title": "Working Help Desk Tickets, Active Directory and Azure AD password reset, VPN Pulse Secure issue.",
+       "channel": "cobuman",
+       "duration": 2129,
+       "views": 17150
+      },
+      {
+       "id": "IE2v3-VYwP8",
+       "title": "Active Directory Help Desk Tasks | Real IT Tickets (Ep 8)",
+       "channel": "IT Edge Network",
+       "duration": 1618,
+       "views": 7803
+      }
+     ]
+    },
+    {
+     "name": "DNS and DHCP explained",
+     "query": "DNS and DHCP explained interview",
+     "videos": [
+      {
+       "id": "sndVKp6o_7M",
+       "title": "Crash Course, Active Directory, DHCP & DNS for Entry Level Tech Support",
+       "channel": "cobuman",
+       "duration": 5009,
+       "views": 1106924
+      },
+      {
+       "id": "NiQTs9DbtW4",
+       "title": "What is DNS? (and how it makes the Internet work)",
+       "channel": "NetworkChuck",
+       "duration": 1462,
+       "views": 969439
+      },
+      {
+       "id": "z_CU-IeOEzU",
+       "title": "Networking For Beginners (2026)- IP Mac Subnet Switch Router DHCP DNS Gateway Firewall NAT DMZ",
+       "channel": "IT k Funde",
+       "duration": 1456,
+       "views": 930788
+      },
+      {
+       "id": "E5bSumTAHZE",
+       "title": "Network Protocols - ARP, FTP, SMTP, HTTP, SSL, TLS, HTTPS, DNS, DHCP - Networking Fundamentals - L6",
+       "channel": "Practical Networking",
+       "duration": 747,
+       "views": 2347195
+      },
+      {
+       "id": "dkeztmx0iXQ",
+       "title": "[Mix Audio] DNS & DHCP Deep Dive Session | Crack Any Interview | Free CCNA Training | By Nitin Tyagi",
+       "channel": "NGCLOUDX",
+       "duration": 11636,
+       "views": 10655
+      },
+      {
+       "id": "9f1AW2it2WY",
+       "title": "How DNS Actually Works (2026) — The Backbone of the Internet Explained",
+       "channel": "IT k Funde",
+       "duration": 1018,
+       "views": 726467
+      }
+     ]
+    },
+    {
+     "name": "Networking basics for interviews",
+     "query": "networking interview questions for help desk",
+     "videos": [
+      {
+       "id": "wq3lNfeveto",
+       "title": "Answering Basic Networking Interview Questions, + a Help Desk Ticket",
+       "channel": "cobuman",
+       "duration": 1557,
+       "views": 118926
+      },
+      {
+       "id": "YxQD_7eIBas",
+       "title": "Best 40 Help Desk and Desktop Support Interview Questions and Answers",
+       "channel": "SkillsBuild Security",
+       "duration": 1432,
+       "views": 333972
+      },
+      {
+       "id": "Eg6ibIGxeGc",
+       "title": "Top 50 Networking Interview Questions and Answers | Networking Interview Preparation | Edureka",
+       "channel": "edureka!",
+       "duration": 2294,
+       "views": 1026106
+      },
+      {
+       "id": "UE4MomFaUqI",
+       "title": "TOP 70 TECH SUPPORT Interview Questions & Answers, Help Desk, Desktop Support, Net Admin, Sys Admin.",
+       "channel": "cobuman",
+       "duration": 3257,
+       "views": 254235
+      },
+      {
+       "id": "iWrloop_NHs",
+       "title": "TOP 40 HELP DESK INTERVIEW QUESTION AND ANSWERS",
+       "channel": "cobuman",
+       "duration": 2926,
+       "views": 226483
+      },
+      {
+       "id": "PjELrp2G9LI",
+       "title": "SERVICE DESK INTERVIEW QUESTIONS & ANSWERS! (Service Desk Analyst, Help Desk & IT Service Desk Jobs)",
+       "channel": "CareerVidz",
+       "duration": 568,
+       "views": 282934
+      }
+     ]
+    },
+    {
+     "name": "Troubleshooting methodology",
+     "query": "IT troubleshooting methodology explained help desk",
+     "videos": [
+      {
+       "id": "LtfDX2f-lMY",
+       "title": "Master Windows 11 Troubleshooting for IT Beginners | Help Desk Skills",
+       "channel": "IT Edge Network",
+       "duration": 1690,
+       "views": 54998
+      },
+      {
+       "id": "R8mXZ_x-JvQ",
+       "title": "How to Troubleshoot ANY IT Help Desk Ticket (Step-by-Step for Beginners)",
+       "channel": "IT Edge Network",
+       "duration": 567,
+       "views": 41932
+      },
+      {
+       "id": "vgisbCjtHz4",
+       "title": "Network Troubleshooting for Beginners - 3 commands , 1 framework,  3 methods",
+       "channel": "IT k Funde",
+       "duration": 957,
+       "views": 264234
+      },
+      {
+       "id": "dovuPm3dGhc",
+       "title": "Network Troubleshooting Methodology - CompTIA Network+ N10-009 - 5.1",
+       "channel": "Professor Messer",
+       "duration": 484,
+       "views": 73081
+      },
+      {
+       "id": "4weBtaz1xdg",
+       "title": "20 Windows Commands Every Help Desk Tech Should Know",
+       "channel": "Jake's Tech",
+       "duration": 1151,
+       "views": 53001
+      },
+      {
+       "id": "8hqBKRbHEqQ",
+       "title": "A 9-Step Troubleshooting Process That Works for Almost Any IT Issue",
+       "channel": "Jake's Tech",
+       "duration": 556,
+       "views": 30535
+      }
+     ]
+    },
+    {
+     "name": "Windows troubleshooting",
+     "query": "windows troubleshooting help desk technician",
+     "videos": [
+      {
+       "id": "2MvT63eZfp0",
+       "title": "Practical Help Desk - Learn IT Fundamentals in 9 Hours",
+       "channel": "The Cyber Mentors",
+       "duration": 33800,
+       "views": 235649
+      },
+      {
+       "id": "sJGVaJIledM",
+       "title": "Top 5 Troubleshooting Steps in I.T. - Information Technology",
+       "channel": "IT Career Questions",
+       "duration": 286,
+       "views": 157847
+      },
+      {
+       "id": "qIenQsBAg2U",
+       "title": "Troubleshooting Windows - CompTIA A+ 220-1202 - 3.1",
+       "channel": "Professor Messer",
+       "duration": 1050,
+       "views": 58234
+      }
+     ]
+    },
+    {
+     "name": "Outlook and Office troubleshooting",
+     "query": "outlook troubleshooting help desk",
+     "videos": [
+      {
+       "id": "Bv_y4kkGLqE",
+       "title": "Troubleshooting Outlook, Desktop Support and Help Desk",
+       "channel": "cobuman",
+       "duration": 1214,
+       "views": 231159
+      },
+      {
+       "id": "XcKrKjwoU1c",
+       "title": "How to Fix Outlook Issues Help Desk Training",
+       "channel": "Jobskillshare Skills-Based Platform",
+       "duration": 737,
+       "views": 124570
+      },
+      {
+       "id": "Z2TTm9SE9XY",
+       "title": "Fix Outlook Not Responding issues: Troubleshooting Tips and Tricks",
+       "channel": "Office365Concepts",
+       "duration": 413,
+       "views": 83324
+      },
+      {
+       "id": "ffXXIGxb1ig",
+       "title": "Working Help Desk Tickets, Outlook Broken, Files disappeared, no reply ping, Overheating PC",
+       "channel": "cobuman",
+       "duration": 1610,
+       "views": 3514
+      },
+      {
+       "id": "ynBnJTiiV48",
+       "title": "IT: Helpdesk (Troubleshooting Outlook Office 365 Using Command Line Switches)",
+       "channel": "Kevtech IT Support",
+       "duration": 1001,
+       "views": 70972
+      },
+      {
+       "id": "du7YM7b_-BY",
+       "title": "Troubleshooting real world IT tickets | Outlook, Phishing email, Power Outage, Voicemail | Ep. 8",
+       "channel": "East Charmer",
+       "duration": 777,
+       "views": 30654
+      }
+     ]
+    },
+    {
+     "name": "Ticketing systems and ServiceNow",
+     "query": "help desk ticketing system explained servicenow",
+     "videos": [
+      {
+       "id": "5zN2VTg9wUQ",
+       "title": "ServiceNow Incident Management, Service Desk/Help Desk Ticketing System, mini Crash Course",
+       "channel": "cobuman",
+       "duration": 1559,
+       "views": 200013
+      },
+      {
+       "id": "UGhcB02FgbU",
+       "title": "Learn I.T. Ticketing Systems - Help Desk Series",
+       "channel": "IT Career Questions",
+       "duration": 1219,
+       "views": 199814
+      },
+      {
+       "id": "Jqyt5Q4CCaY",
+       "title": "ServiceNow | IT Support Ticketing System Training | Demo",
+       "channel": "Jobskillshare Skills-Based Platform",
+       "duration": 1062,
+       "views": 569615
+      },
+      {
+       "id": "Ncf-3LDRKHQ",
+       "title": "ServiceNow Ticketing System Tutorial for Beginners | IT Help Desk Lab",
+       "channel": "SIDNEY STEPHEN",
+       "duration": 402,
+       "views": 28531
+      },
+      {
+       "id": "90D1C-9mogg",
+       "title": "ServiceNow Incident Management Free Course for Help Desk Analysts. Get your experience.👨🏻‍💻👨🏽‍💻👩‍💻",
+       "channel": "cobuman",
+       "duration": 2996,
+       "views": 42727
+      },
+      {
+       "id": "Q6vQeULv4Bg",
+       "title": "Required ServiceNow Knowledge to Work in IT, Help Desk Incident Management Free Training Course",
+       "channel": "cobuman",
+       "duration": 3115,
+       "views": 21219
+      }
+     ]
+    },
+    {
+     "name": "A day in the life of help desk",
+     "query": "day in the life help desk technician",
+     "videos": [
+      {
+       "id": "qXXQFw-Vnxg",
+       "title": "I.T Help Desk : What To Expect On Your First Day",
+       "channel": "202Wink Productions",
+       "duration": 550,
+       "views": 427372
+      },
+      {
+       "id": "dEOCo7mYYuA",
+       "title": "A day in the life of a Service Desk Analyst",
+       "channel": "Tahatū Career Navigator",
+       "duration": 299,
+       "views": 147838
+      },
+      {
+       "id": "yVeGAYZGinU",
+       "title": "A day in the life of a IT Support Technician - Chris Meyer - IT Career Switch",
+       "channel": "IT Career Switch",
+       "duration": 272,
+       "views": 59923
+      },
+      {
+       "id": "FVrGKAReDZ8",
+       "title": "A Day in a Life of IT Support | Working from home",
+       "channel": "East Charmer",
+       "duration": 684,
+       "views": 122751
+      },
+      {
+       "id": "N2XK-XnLnWs",
+       "title": "A Day in the Life of IT Helpdesk Support",
+       "channel": "Vincent Humble",
+       "duration": 618,
+       "views": 113715
+      },
+      {
+       "id": "Ser708FuQiw",
+       "title": "A Realistic Day in the Life Working in IT",
+       "channel": "Jake's Tech",
+       "duration": 574,
+       "views": 90092
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "helpdesk-scenarios",
+   "name": "Troubleshooting Scenarios",
+   "category": "Help Desk & IT Support",
+   "cert": "Think out loud",
+   "description": "How to talk through \"a user can't print / can't connect / is locked out\" scenario questions step by step.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Help desk scenario questions",
+     "query": "help desk scenario based interview questions",
+     "videos": [
+      {
+       "id": "YxQD_7eIBas",
+       "title": "Best 40 Help Desk and Desktop Support Interview Questions and Answers",
+       "channel": "SkillsBuild Security",
+       "duration": 1432,
+       "views": 333972
+      },
+      {
+       "id": "iWrloop_NHs",
+       "title": "TOP 40 HELP DESK INTERVIEW QUESTION AND ANSWERS",
+       "channel": "cobuman",
+       "duration": 2926,
+       "views": 226483
+      },
+      {
+       "id": "epKb1L9nVZw",
+       "title": "SCENARIO-BASED Interview Questions & Answers! (Pass a Situational Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 607,
+       "views": 437236
+      },
+      {
+       "id": "hXoaUutgx1E",
+       "title": "REAL LIFE Scenario Based Manual Testing Interview Questions and Answers Part 1 |  TheTestingAcademy",
+       "channel": "The Testing Academy",
+       "duration": 657,
+       "views": 367403
+      },
+      {
+       "id": "_2SEFvceDE8",
+       "title": "Scenario Based SOC Analyst Interview Questions and Answers | Part 1 | Security Analysts | SOC| Cyber",
+       "channel": "CyberPlatter",
+       "duration": 1552,
+       "views": 71066
+      },
+      {
+       "id": "PjELrp2G9LI",
+       "title": "SERVICE DESK INTERVIEW QUESTIONS & ANSWERS! (Service Desk Analyst, Help Desk & IT Service Desk Jobs)",
+       "channel": "CareerVidz",
+       "duration": 568,
+       "views": 282934
+      }
+     ]
+    },
+    {
+     "name": "User can't connect to the internet",
+     "query": "troubleshooting no internet connection help desk",
+     "videos": [
+      {
+       "id": "zNxeMt8Ckag",
+       "title": "How to Fix Internet Connection Problem (or) no Internet In Windows 10/11 (fixed) | 2023",
+       "channel": "Elite FIX",
+       "duration": 263,
+       "views": 224026
+      },
+      {
+       "id": "f-z5cVPsleM",
+       "title": "Fix WiFi Connected But No Internet Access on Windows 11 - Easy Ways",
+       "channel": "Sandeep Singh",
+       "duration": 597,
+       "views": 208196
+      },
+      {
+       "id": "8Q8XNmF1lEA",
+       "title": "INTERNET CONNECTED BUT NOT WORKING - Troubleshooting Tips",
+       "channel": "Online Tech Tips",
+       "duration": 197,
+       "views": 14705
+      },
+      {
+       "id": "9Kog5O_STyQ",
+       "title": "How to Fix WiFi Connected But No Internet Access in Windows 11 (2026)",
+       "channel": "FIXsage",
+       "duration": 368,
+       "views": 3782
+      }
+     ]
+    },
+    {
+     "name": "Printer issues",
+     "query": "printer troubleshooting help desk",
+     "videos": [
+      {
+       "id": "SUgxOeJJqZc",
+       "title": "Help Desk Tier 1 Installing Printer for Customer, Trouble Ticket Training.",
+       "channel": "cobuman",
+       "duration": 768,
+       "views": 71853
+      },
+      {
+       "id": "R8mXZ_x-JvQ",
+       "title": "How to Troubleshoot ANY IT Help Desk Ticket (Step-by-Step for Beginners)",
+       "channel": "IT Edge Network",
+       "duration": 567,
+       "views": 41932
+      },
+      {
+       "id": "OQmVLHgp56o",
+       "title": "Troubleshooting Printers - CompTIA A+ 220-1101 - 5.6",
+       "channel": "Professor Messer",
+       "duration": 667,
+       "views": 206418
+      },
+      {
+       "id": "6fwpWP9c-4Y",
+       "title": "IT:IT Support/Helpdesk (Troubleshooting Printers Software)",
+       "channel": "Kevtech IT Support",
+       "duration": 1294,
+       "views": 38561
+      },
+      {
+       "id": "DkGrTEpDkGM",
+       "title": "Basic Printing Troubleshooting Steps - I still hate printing",
+       "channel": "IT Career Questions",
+       "duration": 517,
+       "views": 108801
+      },
+      {
+       "id": "_BhO_nYod0o",
+       "title": "Troubleshooting Printers - CompTIA A+ 220-1201 - 5.6",
+       "channel": "Professor Messer",
+       "duration": 715,
+       "views": 87385
+      }
+     ]
+    },
+    {
+     "name": "Account lockouts and password resets",
+     "query": "account locked out active directory unlock help desk",
+     "videos": [
+      {
+       "id": "UnWi79OfTS4",
+       "title": "Help Desk Tier1 Active Directory User Account Unlock and reset password",
+       "channel": "cobuman",
+       "duration": 459,
+       "views": 252711
+      },
+      {
+       "id": "AhCWa2-75y8",
+       "title": "Troubleshooting the most common Active Directory account issues | Real World IT Tickets",
+       "channel": "East Charmer",
+       "duration": 978,
+       "views": 178799
+      },
+      {
+       "id": "d09p5T4O-GI",
+       "title": "Troubleshooting account lockouts in Active Directory",
+       "channel": "vCloudBitsBytes",
+       "duration": 1606,
+       "views": 43483
+      },
+      {
+       "id": "EUIxnggenN8",
+       "title": "Active Directory account lockout issue",
+       "channel": "System Administrator",
+       "duration": 469,
+       "views": 53688
+      }
+     ]
+    },
+    {
+     "name": "Slow computer troubleshooting",
+     "query": "slow computer troubleshooting IT support",
+     "videos": [
+      {
+       "id": "j2RW8Rt1nP4",
+       "title": "Fix Your Slow Computer - 5 Easy Steps - Windows 10 (2025)",
+       "channel": "Gophxr Tech",
+       "duration": 362,
+       "views": 2417571
+      },
+      {
+       "id": "sZl6rNUBbAY",
+       "title": "How To Fix Your Slow Computer - Windows (2026)",
+       "channel": "Gophxr Tech",
+       "duration": 409,
+       "views": 642264
+      },
+      {
+       "id": "6BJCsdm5kQg",
+       "title": "Troubleshooting a Slow Computer | Best Buy Tech Tips",
+       "channel": "Best Buy",
+       "duration": 525,
+       "views": 122577
+      },
+      {
+       "id": "6aSJTJD1X2I",
+       "title": "Help Desk Tier 1 Slow Computer Problem Call Handling",
+       "channel": "cobuman",
+       "duration": 465,
+       "views": 27783
+      },
+      {
+       "id": "VSy-AzG3yhs",
+       "title": "Tech Support Courses TOP 5 REASONS WHY COMPUTER IS SLOW. 100% WORKS SIMPLE FIX.",
+       "channel": "cobuman",
+       "duration": 967,
+       "views": 3220
+      },
+      {
+       "id": "9deRkl9h-rE",
+       "title": "Fix Slow Computer in 3 Minutes - 6 Easy Steps (2026)",
+       "channel": "Gophxr Tech",
+       "duration": 197,
+       "views": 4429
+      }
+     ]
+    },
+    {
+     "name": "Help desk ticket walkthrough",
+     "query": "help desk ticket walkthrough real example",
+     "videos": [
+      {
+       "id": "tw4v6T196mI",
+       "title": "Help Desk Ticket Example: How to Document a Lockout, Step by Step",
+       "channel": "Help Desk From Zero",
+       "duration": 541,
+       "views": 39
+      },
+      {
+       "id": "mNoTynrmFPY",
+       "title": "Every Zendesk ticket action in triggers and automations (with real examples)",
+       "channel": "eesel AI",
+       "duration": 259,
+       "views": 111
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "customer-service",
+   "name": "Customer Service Skills for IT",
+   "category": "Help Desk & IT Support",
+   "cert": "Soft skills",
+   "description": "Help desk is customer service with a technical twist. Your customer support background is a strength — here's how to show it.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Customer service skills for help desk",
+     "query": "customer service skills for help desk IT support",
+     "videos": [
+      {
+       "id": "2MvT63eZfp0",
+       "title": "Practical Help Desk - Learn IT Fundamentals in 9 Hours",
+       "channel": "The Cyber Mentors",
+       "duration": 33800,
+       "views": 235649
+      },
+      {
+       "id": "EV09_5m_DGA",
+       "title": "What Help Desk Jobs Actually Do (It’s Not What You Think)",
+       "channel": "TechWithTerrence",
+       "duration": 456,
+       "views": 66500
+      },
+      {
+       "id": "R8mXZ_x-JvQ",
+       "title": "How to Troubleshoot ANY IT Help Desk Ticket (Step-by-Step for Beginners)",
+       "channel": "IT Edge Network",
+       "duration": 567,
+       "views": 41932
+      },
+      {
+       "id": "o2C2SG12sOs",
+       "title": "Top Skills You Need to Land Your First IT Help Desk Job in 2026",
+       "channel": "JamesyTech",
+       "duration": 462,
+       "views": 5005
+      }
+     ]
+    },
+    {
+     "name": "Handling an angry caller",
+     "query": "how to handle angry customer IT support call",
+     "videos": [
+      {
+       "id": "NOKYveLcpbs",
+       "title": "Mock Call #19: Handling an Irate Customer with Billing Issues | Reassurance and Empathy (TELCO)",
+       "channel": "Jeline Bracamonte ",
+       "duration": 517,
+       "views": 231924
+      },
+      {
+       "id": "aPSThaTxPG0",
+       "title": "How to Handle Irate Customers in a Call Center (WITH SCRIPTS)",
+       "channel": "Kwestyon",
+       "duration": 1022,
+       "views": 220636
+      },
+      {
+       "id": "JsVOye5Nj2s",
+       "title": "English for Call Centers 🙋🏻‍♀️ | Role Play Practice | How to Speak with Angry Customers",
+       "channel": "Single Step English",
+       "duration": 514,
+       "views": 217741
+      },
+      {
+       "id": "ZXH_HTEpqOU",
+       "title": "6 BEST WAYS To Handle Angry Customers",
+       "channel": "Shep Hyken: Customer Service & CX Expert",
+       "duration": 208,
+       "views": 155706
+      },
+      {
+       "id": "d0JpvRUIwyM",
+       "title": "English for Call Centers: Role Play Practice with Very Angry Customers",
+       "channel": "Single Step English",
+       "duration": 446,
+       "views": 50985
+      },
+      {
+       "id": "UuRfj5hWpXM",
+       "title": "Irate customer: 7 tips How to Handle Angry and Abusive Customer Calls",
+       "channel": "CloudTalk",
+       "duration": 380,
+       "views": 22460
+      }
+     ]
+    },
+    {
+     "name": "Explaining tech to non-technical users",
+     "query": "explaining technical things to non technical people",
+     "videos": [
+      {
+       "id": "Fbm5g2-Q2Qk",
+       "title": "What is Microsoft Fabric?  A simple explanation for non-technical people.",
+       "channel": "Access Analytic Learn",
+       "duration": 659,
+       "views": 59412
+      },
+      {
+       "id": "pGK2EuLXL7A",
+       "title": "Explaining Technical Information to Non-Technical People",
+       "channel": "Engineer Man",
+       "duration": 367,
+       "views": 41711
+      },
+      {
+       "id": "y4BsrtYGliQ",
+       "title": "Teaching Old People How To Use Technology",
+       "channel": "Michael Jae",
+       "duration": 284,
+       "views": 34834
+      },
+      {
+       "id": "b_zz_tRWEK8",
+       "title": "Linux Containers Explained for Non-Technical People",
+       "channel": "That DevOps Guy",
+       "duration": 739,
+       "views": 4660
+      }
+     ]
+    },
+    {
+     "name": "Phone etiquette for help desk",
+     "query": "help desk phone etiquette call tips",
+     "videos": [
+      {
+       "id": "Ej881QxWeHM",
+       "title": "Help Desk Training - Answering the Phone - Episode 1",
+       "channel": "IT Career Questions",
+       "duration": 391,
+       "views": 160360
+      },
+      {
+       "id": "UualAX3MXIk",
+       "title": "Help Desk Call Handling Guide and Procedure Template",
+       "channel": "cobuman",
+       "duration": 504,
+       "views": 62923
+      },
+      {
+       "id": "5zLjFaUyGAo",
+       "title": "Master Professional Phone Etiquette | Essential Tips for Success",
+       "channel": "Business Training Media",
+       "duration": 467,
+       "views": 10901
+      }
+     ]
+    },
+    {
+     "name": "Customer service to IT career change",
+     "query": "customer service to IT help desk career change",
+     "videos": [
+      {
+       "id": "IzGOD77eymo",
+       "title": "Break into IT Help Desk in 30 Days | No Experience | No Certs",
+       "channel": "IT Edge Network",
+       "duration": 1309,
+       "views": 148440
+      },
+      {
+       "id": "ArRd7aU8c0k",
+       "title": "How To Career Switch from Customer Service Job| Radha Shrivastava #careerswitch",
+       "channel": "Radha Shrivastava",
+       "duration": 440,
+       "views": 20851
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-interview-tips",
+   "name": "How to Pass a Tech Interview",
+   "category": "Tech Interviews",
+   "cert": "Interview strategy",
+   "description": "General tech interview strategy: preparing, answering technical questions clearly, and what interviewers really look for.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "IT interview tips",
+     "query": "IT job interview tips how to prepare",
+     "videos": [
+      {
+       "id": "0siE31sqz0Q",
+       "title": "Doing This (Almost) GUARANTEES You Get Hired In A Job Interview!",
+       "channel": "Vinh Giang",
+       "duration": 375,
+       "views": 2410822
+      },
+      {
+       "id": "U0YdO6zGSHk",
+       "title": "Top 10 Most Common Job Interview Questions ANSWERED",
+       "channel": "Cass Thompson Career Advice",
+       "duration": 949,
+       "views": 2203218
+      },
+      {
+       "id": "ZdjJdoEwCY4",
+       "title": "3 Tips to Crush Your Next Job Interview",
+       "channel": "Valuetainment",
+       "duration": 235,
+       "views": 468038
+      },
+      {
+       "id": "mmQcX6HpCGs",
+       "title": "6 Steps to ACE your Job Interview (+ pep talk!)",
+       "channel": "AdviceWithErin",
+       "duration": 627,
+       "views": 1237948
+      },
+      {
+       "id": "aiQQu7xRLrw",
+       "title": "The Ultimate Hack to NAIL Every Job Interview",
+       "channel": "Andrew Bustamante",
+       "duration": 659,
+       "views": 1007283
+      },
+      {
+       "id": "DzbFBgGUGdU",
+       "title": "Watch this BEFORE Your Job Interview",
+       "channel": "Leila Hormozi",
+       "duration": 207,
+       "views": 659752
+      }
+     ]
+    },
+    {
+     "name": "What to say when you don't know the answer",
+     "query": "what to say when you don't know the answer interview IT",
+     "videos": [
+      {
+       "id": "HmgBS0KNCKY",
+       "title": "What to Say When You Don’t Know the Answer (Interview Tactics)",
+       "channel": "Career Growth With Lucy",
+       "duration": 755,
+       "views": 132311
+      },
+      {
+       "id": "zpOEDKGVcxA",
+       "title": "How to Answer Interview Questions when You Lack the Experience",
+       "channel": "Andrew LaCivita",
+       "duration": 191,
+       "views": 143613
+      },
+      {
+       "id": "WwYwQyTOiOk",
+       "title": "IT Helpdesk Interview Questions and Answers (2026) – Get Hired With No Experience",
+       "channel": "Jake's Tech",
+       "duration": 273,
+       "views": 189481
+      },
+      {
+       "id": "ZqNorUIgIe8",
+       "title": "How to Answer an Interview Question you DIDN'T Prepare For",
+       "channel": "Jeff Su",
+       "duration": 426,
+       "views": 110510
+      }
+     ]
+    },
+    {
+     "name": "Technical interview tips for beginners",
+     "query": "technical interview tips for beginners IT",
+     "videos": [
+      {
+       "id": "e0E6-dRPcJA",
+       "title": "How to Answer in Technical Interview (Best Technical Interview tips)",
+       "channel": "Jenny's Lectures CS IT",
+       "duration": 483,
+       "views": 591659
+      },
+      {
+       "id": "1t1_a1BZ04o",
+       "title": "How to NOT Fail a Technical Interview",
+       "channel": "Fireship",
+       "duration": 506,
+       "views": 2126081
+      },
+      {
+       "id": "ajI9R-6saEk",
+       "title": "How To Pass Technical Interviews When You Suck At LeetCode",
+       "channel": "Andrew Hu",
+       "duration": 872,
+       "views": 296860
+      },
+      {
+       "id": "n9baKDP91ko",
+       "title": "TECHNICAL Job Interview Questions And Answers!",
+       "channel": "CareerVidz",
+       "duration": 780,
+       "views": 227657
+      },
+      {
+       "id": "zwjm8zmbEbA",
+       "title": "How To Ace a Technical Job Interview",
+       "channel": "IT Career Questions",
+       "duration": 435,
+       "views": 91470
+      },
+      {
+       "id": "alleTCBUj9o",
+       "title": "Entry Level I.T. Interview Tips",
+       "channel": "IT Career Questions",
+       "duration": 349,
+       "views": 84110
+      }
+     ]
+    },
+    {
+     "name": "What IT hiring managers look for",
+     "query": "what IT hiring managers look for entry level",
+     "videos": [
+      {
+       "id": "hr2yGyoAifY",
+       "title": "What Do Hiring Managers Look For In Job Interviews?",
+       "channel": "A Life After Layoff",
+       "duration": 1070,
+       "views": 65333
+      },
+      {
+       "id": "bsDPFISY8Lc",
+       "title": "What IT Managers Want in Entry-Level IT Candidates",
+       "channel": "IT Edge Network",
+       "duration": 929,
+       "views": 2647
+      },
+      {
+       "id": "cygR9haf-i0",
+       "title": "What Hiring Managers Look for in Second Interviews",
+       "channel": "Bill Benoist ",
+       "duration": 236,
+       "views": 6339
+      },
+      {
+       "id": "WVh6nouCOwU",
+       "title": "Entry-Level IT Interview Questions That Actually Get You Hired in 2026",
+       "channel": "IT Edge Network",
+       "duration": 536,
+       "views": 5835
+      },
+      {
+       "id": "Xw9AliYTVKE",
+       "title": "Why You Can't Get A Entry Level Cybersecurity Job (And How To Fix It)",
+       "channel": "Cybersecurity with G",
+       "duration": 441,
+       "views": 3724
+      }
+     ]
+    },
+    {
+     "name": "Common IT interview mistakes",
+     "query": "IT interview mistakes to avoid",
+     "videos": [
+      {
+       "id": "vnuefk2djjk",
+       "title": "First Job Interview: Mistakes to AVOID (Do This Instead👍) | The Interview Game by Indeed",
+       "channel": "Indeed",
+       "duration": 435,
+       "views": 866336
+      },
+      {
+       "id": "eza-l-kBK40",
+       "title": "10 Things You Should Avoid Revealing In A Job Interview - Interview Tips",
+       "channel": "A Life After Layoff",
+       "duration": 755,
+       "views": 2149228
+      },
+      {
+       "id": "vU3dL1cNqgQ",
+       "title": "Job Interviews | Do not do these 7 Major Mistakes in Job Interview",
+       "channel": "Apna College",
+       "duration": 665,
+       "views": 1105961
+      },
+      {
+       "id": "OvufRkoD-D0",
+       "title": "System Design Interview – BIGGEST Mistakes to Avoid",
+       "channel": "ByteByteGo",
+       "duration": 408,
+       "views": 131324
+      },
+      {
+       "id": "V_L2aWCdO4A",
+       "title": "5 Informational Interview Mistakes to Avoid!",
+       "channel": "Jeff Su",
+       "duration": 515,
+       "views": 98007
+      },
+      {
+       "id": "yBYd5USasXg",
+       "title": "Five User Interview Mistakes to Avoid (in 5 Minutes)",
+       "channel": "NNgroup",
+       "duration": 354,
+       "views": 68855
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remote-interviews",
+   "name": "Remote & Video Interviews",
+   "category": "Tech Interviews",
+   "cert": "Remote jobs",
+   "description": "Most remote help desk jobs interview over Zoom or Teams. Set up, look professional and sound confident on camera.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Video interview tips",
+     "query": "video interview tips zoom teams",
+     "videos": [
+      {
+       "id": "PpbhaVjV2QI",
+       "title": "TOP 10 VIRTUAL JOB INTERVIEW TIPS! (How to PASS an Online Zoom, Skype, or HireVue Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 494,
+       "views": 869519
+      },
+      {
+       "id": "YPH9PONqDbo",
+       "title": "5 Clever Virtual Interview Tips According to Psychology - Ace that Zoom!",
+       "channel": "Self Made Millennial",
+       "duration": 740,
+       "views": 447724
+      },
+      {
+       "id": "N7Zfd9R9Q2o",
+       "title": "10 Interview Video Tips to Prepare for Zoom & Virtual Interviews",
+       "channel": "Self Made Millennial",
+       "duration": 544,
+       "views": 66159
+      },
+      {
+       "id": "Si4GLeQoqLA",
+       "title": "How To Ace Your Job Interview Over Zoom | Forbes",
+       "channel": "Forbes",
+       "duration": 408,
+       "views": 390177
+      },
+      {
+       "id": "syfPzQWwbTk",
+       "title": "How to Ace Your Video Interview | WSJ",
+       "channel": "The Wall Street Journal",
+       "duration": 334,
+       "views": 338025
+      },
+      {
+       "id": "rvWA7ybe8Io",
+       "title": "Sample Online Job Interview via Zoom",
+       "channel": "MAMIKEYT",
+       "duration": 414,
+       "views": 320587
+      }
+     ]
+    },
+    {
+     "name": "Phone screen tips",
+     "query": "phone screen interview tips recruiter",
+     "videos": [
+      {
+       "id": "_zkmdg5iWKE",
+       "title": "How to ACE Your Recruiter Phone Screen Interview (Prep Fast, Answer Smart, Win the Call)",
+       "channel": "Nabil Anouti",
+       "duration": 959,
+       "views": 125678
+      },
+      {
+       "id": "niOj6Ag_x1U",
+       "title": "How to ACE your Tech Recruiter Phone Screen Interview (What is a phone screen?)",
+       "channel": "Mika Kim",
+       "duration": 898,
+       "views": 76474
+      },
+      {
+       "id": "JY4rnwYv51A",
+       "title": "Ex-Google Recruiter Explains: The Interview Secret to Getting Hired",
+       "channel": "Farah Sharghi",
+       "duration": 353,
+       "views": 816637
+      },
+      {
+       "id": "Z5NvH5WFvKo",
+       "title": "6 Big Questions to Ask the Recruiter in a Job Interview Screen",
+       "channel": "Andrew LaCivita",
+       "duration": 572,
+       "views": 116424
+      },
+      {
+       "id": "hjOS5UF18LE",
+       "title": "How to Pass the Phone Interview from Google Technical Recruiter",
+       "channel": "Aced (formerly Exponent)",
+       "duration": 912,
+       "views": 113784
+      },
+      {
+       "id": "TFKJ5I4VLjc",
+       "title": "Phone Interview with a Recruiter",
+       "channel": "Jeff H Sipe - Practice Interviews ",
+       "duration": 1176,
+       "views": 67293
+      }
+     ]
+    },
+    {
+     "name": "Remote help desk jobs explained",
+     "query": "remote help desk jobs how to get",
+     "videos": [
+      {
+       "id": "IzGOD77eymo",
+       "title": "Break into IT Help Desk in 30 Days | No Experience | No Certs",
+       "channel": "IT Edge Network",
+       "duration": 1309,
+       "views": 148444
+      },
+      {
+       "id": "EV09_5m_DGA",
+       "title": "What Help Desk Jobs Actually Do (It’s Not What You Think)",
+       "channel": "TechWithTerrence",
+       "duration": 456,
+       "views": 66500
+      },
+      {
+       "id": "gZYk5pUzXyg",
+       "title": "How To Get A Help Desk Job With No Experience In 2026",
+       "channel": "BigBroTECH",
+       "duration": 853,
+       "views": 62977
+      },
+      {
+       "id": "Y4S6nYUoAiA",
+       "title": "How I Got My First Help Desk Job with ZERO EXPERIENCE",
+       "channel": "Simone's Studio",
+       "duration": 648,
+       "views": 17919
+      },
+      {
+       "id": "fvMB8R9DmWw",
+       "title": "Help Desk vs Tech Support The Truth About These Jobs",
+       "channel": "TechWithTerrence",
+       "duration": 526,
+       "views": 4427
+      },
+      {
+       "id": "7CP5YAHsOtk",
+       "title": "How I Escaped Help Desk Fast (Step-by-Step)",
+       "channel": "Jake's Tech",
+       "duration": 610,
+       "views": 12877
+      }
+     ]
+    },
+    {
+     "name": "Work from home IT jobs",
+     "query": "work from home IT support jobs entry level",
+     "videos": [
+      {
+       "id": "oIJWfdSjMLk",
+       "title": "Work From Home: Answer Email/Afternoon Evening Shift (Entry Level Jobs That Pay A Decent Wage)",
+       "channel": "Kat Lewis",
+       "duration": 315,
+       "views": 10048
+      },
+      {
+       "id": "LQbdNyyxgKk",
+       "title": "Zillow is hiring Remote plus No Phone No Experience Work From Home Jobs 2026",
+       "channel": "Work From Homies",
+       "duration": 699,
+       "views": 51866
+      },
+      {
+       "id": "wmKeVTST-VM",
+       "title": "HR + Claims + Support WITH TRAINING: Entry Level Work From Home Jobs For Beginners",
+       "channel": "Kat Lewis",
+       "duration": 483,
+       "views": 3796
+      },
+      {
+       "id": "gYtt0kjpsic",
+       "title": "QUIET No/Low Phone + No Experience Work From Home Jobs 2026",
+       "channel": "Real Home Jobs Now",
+       "duration": 651,
+       "views": 12463
+      },
+      {
+       "id": "BDszpLbiZxw",
+       "title": "4 Entry-Level REMOTE IT Support JOBS Hiring Right Now (2025)!",
+       "channel": "Side Hustle 247",
+       "duration": 451,
+       "views": 3328
+      },
+      {
+       "id": "9EoN_-jdxiw",
+       "title": "8 (Very) Entry Level Remote Jobs That Are NOT Customer Service or Call Center",
+       "channel": "Kat Lewis",
+       "duration": 826,
+       "views": 10336
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-level-roles",
+   "name": "Beyond Help Desk Interviews",
+   "category": "Tech Interviews",
+   "cert": "Level up",
+   "description": "Questions for the next step up: desktop support, NOC technician, junior system administrator.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "NOC technician interview",
+     "query": "NOC technician interview questions",
+     "videos": [
+      {
+       "id": "yg3ALQCJ4Q4",
+       "title": "Crack the Code: Top Network Admin and NOC Technician Interview Questions and Expert Answers",
+       "channel": "cobuman",
+       "duration": 1761,
+       "views": 79426
+      },
+      {
+       "id": "2D5u5hdqhJM",
+       "title": "Prepare for Your NOC Technician Interview: Top 20 Questions and Expert Answers",
+       "channel": "cobuman",
+       "duration": 1014,
+       "views": 89960
+      },
+      {
+       "id": "IF8Y4pnnyzs",
+       "title": "TOP 10 NOC Network Engineer Interview Questions & Answers",
+       "channel": "Network Engineer Stuff",
+       "duration": 883,
+       "views": 143713
+      },
+      {
+       "id": "Rtuyl8e-YTY",
+       "title": "TOP 20 NOC Technician Interview Questions and Answers #techsupport",
+       "channel": "cobuman",
+       "duration": 695,
+       "views": 15332
+      },
+      {
+       "id": "XkjmlVGKO_o",
+       "title": "NOC Engineer interview questions | Network Engineering",
+       "channel": "Respek Tha Tech",
+       "duration": 1093,
+       "views": 47001
+      },
+      {
+       "id": "WwYwQyTOiOk",
+       "title": "IT Helpdesk Interview Questions and Answers (2026) – Get Hired With No Experience",
+       "channel": "Jake's Tech",
+       "duration": 273,
+       "views": 189481
+      }
+     ]
+    },
+    {
+     "name": "Junior system administrator interview",
+     "query": "junior system administrator interview questions",
+     "videos": [
+      {
+       "id": "YAZ6MlOYO1E",
+       "title": "Top 50 🔥 System Administrator Interview Questions and Answers",
+       "channel": "SkillsBuild Security",
+       "duration": 1355,
+       "views": 176215
+      },
+      {
+       "id": "um7cwOJQZp8",
+       "title": "How to Pass your IT System Administrator Interview: Top Interview Questions RIGHT NOW",
+       "channel": "Tech With Emilio",
+       "duration": 2106,
+       "views": 52370
+      },
+      {
+       "id": "mSO37hFadvE",
+       "title": "SYSTEM ADMINISTRATOR Interview Questions and TOP SCORING ANSWERS for 2020!",
+       "channel": "CareerVidz",
+       "duration": 816,
+       "views": 167089
+      },
+      {
+       "id": "ngrwwJzPzTk",
+       "title": "System Administrator Interview Questions and Answer  | System Admin Interview questions with answers",
+       "channel": "IT wale baba ",
+       "duration": 1347,
+       "views": 35019
+      },
+      {
+       "id": "Uu6wbL70u9I",
+       "title": "Top 15 System Administrator Interview Questions and Answers RIGHT NOW!",
+       "channel": "Tech With Emilio",
+       "duration": 1340,
+       "views": 14746
+      },
+      {
+       "id": "Ec2D3WozY-k",
+       "title": "Jr Systems Admin Interview Questions | Sys Admin Tools to Know | Sys admin Soft Skills to Have",
+       "channel": "Gadgetools Unlimited",
+       "duration": 1035,
+       "views": 28707
+      }
+     ]
+    },
+    {
+     "name": "Network technician interview",
+     "query": "network technician interview questions entry level",
+     "videos": [
+      {
+       "id": "yHRyNzEo8VM",
+       "title": "5 Networking Interview Questions You MUST Know (2026)",
+       "channel": "IT k Funde",
+       "duration": 1226,
+       "views": 247415
+      },
+      {
+       "id": "hl_hhLvC2Vc",
+       "title": "Top 50 🔥 Network Administrator Interview Questions and Answers",
+       "channel": "SkillsBuild Security",
+       "duration": 1525,
+       "views": 162494
+      },
+      {
+       "id": "wq3lNfeveto",
+       "title": "Answering Basic Networking Interview Questions, + a Help Desk Ticket",
+       "channel": "cobuman",
+       "duration": 1557,
+       "views": 118926
+      },
+      {
+       "id": "dEIhgILO1hw",
+       "title": "Top 25 Data Center Technician Interview Questions and Answers | Data Center Technician",
+       "channel": "Practical Interview and Current Affairs Today",
+       "duration": 1123,
+       "views": 38352
+      },
+      {
+       "id": "rlb-45NIt4Q",
+       "title": "Network Technician Interview Questions and Answers for 2026",
+       "channel": "CareerGuide",
+       "duration": 773,
+       "views": 9257
+      },
+      {
+       "id": "vaayyBy66fs",
+       "title": "A Network Engineers Guide To Passing Technical Interviews",
+       "channel": "Tech With Wali",
+       "duration": 714,
+       "views": 15223
+      }
+     ]
+    },
+    {
+     "name": "Help desk to sysadmin roadmap",
+     "query": "help desk to system administrator career path",
+     "videos": [
+      {
+       "id": "Lo18bAePNsU",
+       "title": "UNFAIR ADVANTAGE to move from HELP DESK TO SYSTEM ADMINISTRATOR",
+       "channel": "IT Career Guide",
+       "duration": 668,
+       "views": 52377
+      },
+      {
+       "id": "iBrKcAwrDNA",
+       "title": "How to Level Up to Systems Administrator from Help Desk & Desktop Support | Skills & Mindset Needed",
+       "channel": "SkillsBuild Security",
+       "duration": 796,
+       "views": 4561
+      },
+      {
+       "id": "BgZoKEc-cKo",
+       "title": "Why System Administrator is the Best Way to Enter the IT Industry | Complete Career Guide 2026.",
+       "channel": "Teach Me Cloud",
+       "duration": 683,
+       "views": 2321
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "star-method",
+   "name": "The STAR Method",
+   "category": "HR & Behavioral",
+   "cert": "Behavioral answers",
+   "description": "Situation, Task, Action, Result — the structure HR and hiring managers expect for \"Tell me about a time when…\" questions.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "STAR method explained",
+     "query": "STAR method interview explained",
+     "videos": [
+      {
+       "id": "JkHOvJa4_hc",
+       "title": "22 STAR METHOD Interview Questions and Answers",
+       "channel": "Amri Celeste - Interview Coach",
+       "duration": 3068,
+       "views": 319793
+      },
+      {
+       "id": "ZSSID5mp93o",
+       "title": "Answering Behavioral Interview Questions Using the STAR Method",
+       "channel": "Self Made Millennial",
+       "duration": 522,
+       "views": 872494
+      },
+      {
+       "id": "UQrTMxouDUY",
+       "title": "STAR Method - How to Ace Your Amazon Interview",
+       "channel": "Inside Amazon",
+       "duration": 359,
+       "views": 439079
+      },
+      {
+       "id": "dWK26jZgsM8",
+       "title": "STAR Interview Method Explained",
+       "channel": "EPM",
+       "duration": 536,
+       "views": 333117
+      },
+      {
+       "id": "WRLF8ULhZmw",
+       "title": "How to use the STAR method to answer interview questions",
+       "channel": "Hudson Recruitment",
+       "duration": 215,
+       "views": 222546
+      },
+      {
+       "id": "xwN2uu9DmSE",
+       "title": "STAR interview method: Answer any question!",
+       "channel": "Voomer",
+       "duration": 418,
+       "views": 133197
+      }
+     ]
+    },
+    {
+     "name": "STAR method examples",
+     "query": "STAR method interview answer examples",
+     "videos": [
+      {
+       "id": "uQEuo7woEEk",
+       "title": "STAR INTERVIEW QUESTIONS & ANSWERS! (The STAR TECHNIQUE for Behavioural Interview Questions!)",
+       "channel": "CareerVidz",
+       "duration": 670,
+       "views": 1089077
+      },
+      {
+       "id": "WdyiUe7_3cA",
+       "title": "Answering behavioral interview questions is shockingly uncomplicated",
+       "channel": "Matt Huang",
+       "duration": 1902,
+       "views": 1059763
+      },
+      {
+       "id": "2uM7gYuOvr4",
+       "title": "BEHAVIOURAL Interview Questions & Answers! (The STAR Technique for Behavioral Interview Questions!)",
+       "channel": "CareerVidz",
+       "duration": 914,
+       "views": 772470
+      },
+      {
+       "id": "dRqN4BuhCHU",
+       "title": "STAR Method Interview: How to Answer Behavioral Questions (With Examples)",
+       "channel": "Jay Feng",
+       "duration": 779,
+       "views": 26604
+      },
+      {
+       "id": "EqFZZGiI0TA",
+       "title": "STAR INTERVIEW QUESTIONS & ANSWERS! (The STAR METHOD for Behavioural Interview Questions) 100% PASS!",
+       "channel": "CareerVidz",
+       "duration": 712,
+       "views": 75421
+      },
+      {
+       "id": "c-LmSNZIhok",
+       "title": "Competency Based interviews (Ultimate guide 2027) With Questions and STAR answers",
+       "channel": "Get Hired Faster | InterviewGold",
+       "duration": 1696,
+       "views": 31726
+      }
+     ]
+    },
+    {
+     "name": "Behavioral interview questions",
+     "query": "behavioral interview questions and answers",
+     "videos": [
+      {
+       "id": "IV30jAw7dxA",
+       "title": "How to Answer Behavioral Interview Questions Sample Answers",
+       "channel": "Self Made Millennial",
+       "duration": 471,
+       "views": 2515821
+      },
+      {
+       "id": "s5dFyZOoHns",
+       "title": "15 BEHAVIORAL Interview Questions and Answers (STAR Method included)",
+       "channel": "Amri Celeste - Interview Coach",
+       "duration": 2324,
+       "views": 164674
+      },
+      {
+       "id": "CAda15Tawlg",
+       "title": "Behavioral Interview: Common Questions Broken Down by Ex-Meta & Amazon Senior Managers",
+       "channel": "Hello Interview",
+       "duration": 4009,
+       "views": 230633
+      },
+      {
+       "id": "0Qu7KKv64zM",
+       "title": "TOP 7 BEHAVIOURAL INTERVIEW QUESTIONS & ANSWERS! (How to ANSWER Behavioral Interview Questions!)",
+       "channel": "CareerVidz",
+       "duration": 638,
+       "views": 171778
+      },
+      {
+       "id": "JFTDDQyXVL8",
+       "title": "How to Answer Behavioral Interview Questions | Best Answer | What Recruiters Look For",
+       "channel": "The Companies Expert",
+       "duration": 383,
+       "views": 71584
+      },
+      {
+       "id": "Y1IrwVZO8Bc",
+       "title": "Best Behavioral Interview Answers | The Interview Game by Indeed",
+       "channel": "Indeed",
+       "duration": 459,
+       "views": 286330
+      }
+     ]
+    },
+    {
+     "name": "Tell me about a time you solved a problem",
+     "query": "tell me about a time you solved a difficult problem interview",
+     "videos": [
+      {
+       "id": "TJ5HXw7NAts",
+       "title": "INTERVIEW QUESTION: Tell Me About A Time You Handled A Difficult Situation? (The BEST Answer!)",
+       "channel": "CareerVidz",
+       "duration": 444,
+       "views": 678269
+      },
+      {
+       "id": "ExafypTqZ-I",
+       "title": "Tell Me About A Time You Dealt With A Difficult Customer! (Behavioural Interview Question & Answer!)",
+       "channel": "CareerVidz",
+       "duration": 401,
+       "views": 199495
+      },
+      {
+       "id": "gg0Vwfg_MBc",
+       "title": "\"Describe A Time When You Solved A Difficult Problem\" INTERVIEW QUESTION",
+       "channel": "CareerVidz",
+       "duration": 470,
+       "views": 426258
+      },
+      {
+       "id": "FHJRwUsVIkI",
+       "title": "TELL ME ABOUT A TIME YOU HAD TO OVERCOME A CHALLENGING PROBLEM! (Behavioural Interview Question!)",
+       "channel": "CareerVidz",
+       "duration": 463,
+       "views": 130682
+      },
+      {
+       "id": "cVlRjIJ8Dik",
+       "title": "Interview Tips: How to Answer \"Tell me about a time you handled a difficult situation\"",
+       "channel": "Cass Thompson Career Advice",
+       "duration": 409,
+       "views": 116842
+      },
+      {
+       "id": "X7FSCOmJtBg",
+       "title": "BEHAVIOURAL INTERVIEW QUESTION: “Tell Me About A Time You Made A Mistake!” (The #1 BEST ANSWER!)",
+       "channel": "CareerVidz",
+       "duration": 333,
+       "views": 114993
+      }
+     ]
+    },
+    {
+     "name": "Tell me about a difficult customer",
+     "query": "tell me about a time you dealt with a difficult customer",
+     "videos": [
+      {
+       "id": "JhT78hxj3Yc",
+       "title": "TELL ME ABOUT A TIME YOU DELIVERED EXCELLENT CUSTOMER SERVICE! (Behavioural Interview Question!)",
+       "channel": "CareerVidz",
+       "duration": 434,
+       "views": 56900
+      },
+      {
+       "id": "-7OIk2ZXBCg",
+       "title": "Tell me a time You Handled a Difficult Situation (Interview Question)",
+       "channel": "Jeff Su",
+       "duration": 424,
+       "views": 109433
+      },
+      {
+       "id": "gfTS6LGz7CU",
+       "title": "Job interview questions and answers (Part 12): How would you deal with a difficult customer?",
+       "channel": "Snagajob",
+       "duration": 205,
+       "views": 263029
+      },
+      {
+       "id": "MkNXRawYhJI",
+       "title": "How Would You Deal With A Difficult Customer? (INTERVIEW QUESTIONS & ANSWERS!)",
+       "channel": "CareerVidz",
+       "duration": 293,
+       "views": 221837
+      },
+      {
+       "id": "tPn-EqomL20",
+       "title": "“HOW WOULD YOU DEAL WITH A DIFFICULT CUSTOMER?” (Customer Service Interview Questions & Answers!)",
+       "channel": "CareerVidz",
+       "duration": 322,
+       "views": 65816
+      },
+      {
+       "id": "2ph7Z2Rhjyo",
+       "title": "Tell me about a time you had to deal with an upset customer? Question and Sample Answer",
+       "channel": "Jeff H Sipe - Practice Interviews ",
+       "duration": 397,
+       "views": 4528
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hr-questions",
+   "name": "Common HR Questions",
+   "category": "HR & Behavioral",
+   "cert": "HR round",
+   "description": "The questions almost every HR screen asks and how to answer them without rambling.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Tell me about yourself",
+     "query": "tell me about yourself best answer",
+     "videos": [
+      {
+       "id": "EzGH3hZuJVk",
+       "title": "Interview Question: Tell Me About Yourself | Best Answer for Freshers & Experienced People ✓",
+       "channel": "The Urban Fight",
+       "duration": 469,
+       "views": 24155355
+      },
+      {
+       "id": "TQHW7gGjrCQ",
+       "title": "Tell Me About Yourself | Best Answer (from former CEO)",
+       "channel": "The Companies Expert",
+       "duration": 315,
+       "views": 10113745
+      },
+      {
+       "id": "kayOhGRcNt4",
+       "title": "Tell Me About Yourself - A Good Answer to This Interview Question",
+       "channel": "Linda Raynier",
+       "duration": 426,
+       "views": 25273740
+      },
+      {
+       "id": "5v-wyR5emRw",
+       "title": "Tell Me About Yourself - A Good Answer To This Interview Question",
+       "channel": "Dan Lok",
+       "duration": 602,
+       "views": 20279743
+      },
+      {
+       "id": "m5kR7TPAkSw",
+       "title": "How to answer \"Tell Me About Yourself\"?",
+       "channel": "Jobspeaker",
+       "duration": 266,
+       "views": 2535097
+      },
+      {
+       "id": "1ey58zDpBgE",
+       "title": "3 Steps to Answer Tell Me About Yourself - Example included!",
+       "channel": "Self Made Millennial",
+       "duration": 688,
+       "views": 2074836
+      }
+     ]
+    },
+    {
+     "name": "Why should we hire you",
+     "query": "why should we hire you best answer",
+     "videos": [
+      {
+       "id": "WQ6snVCCgt4",
+       "title": "Why Should We Hire You? | Best Answer (from former CEO)",
+       "channel": "The Companies Expert",
+       "duration": 333,
+       "views": 4971461
+      },
+      {
+       "id": "CyXLhHQS3KY",
+       "title": "Interview Question: Why Should We Hire You? | Best Answer for Freshers & Experienced People ✓",
+       "channel": "The Urban Fight",
+       "duration": 365,
+       "views": 2268688
+      },
+      {
+       "id": "Ix9msJx9e5s",
+       "title": "Why Should We Hire You? | Best Answer for Freshers & Experienced People | ChetChat Interview Tips",
+       "channel": "ChetChat",
+       "duration": 627,
+       "views": 1451972
+      },
+      {
+       "id": "5NVYg2HNAdA",
+       "title": "\"Why Should We Hire You?\" How to Answer this Interview Question",
+       "channel": "Fisher College of Business",
+       "duration": 385,
+       "views": 2532498
+      },
+      {
+       "id": "of5JSi_Im9M",
+       "title": "Why should we hire you? BEST ANSWER | Interview Tips",
+       "channel": "Cass Thompson Career Advice",
+       "duration": 355,
+       "views": 225473
+      },
+      {
+       "id": "l7rz2297BzY",
+       "title": "Why Should We Hire You? | Best Sample Answer For Freshers & Experienced People",
+       "channel": "Diksha Arora - Interview Coach",
+       "duration": 262,
+       "views": 186034
+      }
+     ]
+    },
+    {
+     "name": "What is your greatest weakness",
+     "query": "what is your greatest weakness best answer",
+     "videos": [
+      {
+       "id": "yzWo8EXsfTs",
+       "title": "What is your Weakness? | Best Answer (from former CEO)",
+       "channel": "The Companies Expert",
+       "duration": 252,
+       "views": 2129287
+      },
+      {
+       "id": "xPmV9lJqnTQ",
+       "title": "What Is Your Weakness | Best Answer (from former CEO) - The Recruiter's Perspective on this Question",
+       "channel": "The Companies Expert",
+       "duration": 843,
+       "views": 748701
+      },
+      {
+       "id": "9LXk9vlp6tQ",
+       "title": "WHAT ARE YOUR STRENGTHS AND WEAKNESSES? (The 3 BEST SAMPLE ANSWERS to this JOB INTERVIEW QUESTION!)",
+       "channel": "CareerVidz",
+       "duration": 599,
+       "views": 502381
+      },
+      {
+       "id": "i4LKoegE8P0",
+       "title": "How to answer \"What is Your Greatest Weakness?\"",
+       "channel": "Jobspeaker",
+       "duration": 264,
+       "views": 464055
+      },
+      {
+       "id": "UX_dxcjp5Gw",
+       "title": "WHAT’S YOUR BIGGEST WEAKNESS? (11 GOOD WEAKNESSES To Use In A JOB INTERVIEW!)",
+       "channel": "CareerVidz",
+       "duration": 760,
+       "views": 5027964
+      },
+      {
+       "id": "VwzFWmNX7GI",
+       "title": "Interview Question: “What Are Your Weaknesses?” And You Say, “...”",
+       "channel": "Dan Lok",
+       "duration": 296,
+       "views": 3925921
+      }
+     ]
+    },
+    {
+     "name": "Why do you want to work here",
+     "query": "why do you want to work here interview answer",
+     "videos": [
+      {
+       "id": "6OW2QIzg4VI",
+       "title": "WHY DO YOU WANT TO WORK HERE? (How to ANSWER this Difficult but COMMON INTERVIEW QUESTION!)",
+       "channel": "CareerVidz",
+       "duration": 404,
+       "views": 347128
+      },
+      {
+       "id": "x-4MewJpaso",
+       "title": "Why Do You Want to Work Here? (Answer this Tricky Question)",
+       "channel": "Jeff Su",
+       "duration": 514,
+       "views": 276309
+      },
+      {
+       "id": "v9IcVdK0Eig",
+       "title": "How to Answer Why Do You Want to Work Here?",
+       "channel": "Self Made Millennial",
+       "duration": 368,
+       "views": 267122
+      },
+      {
+       "id": "NASw-wjrMO4",
+       "title": "Why do you want to work with us interview question",
+       "channel": "Perminus Wainaina",
+       "duration": 385,
+       "views": 204766
+      },
+      {
+       "id": "rzYOk2qpGXU",
+       "title": "How to Answer \"Why do you want to work here?\" in an Interview - The BEST tips from a Recruiter!",
+       "channel": "Emily Durham",
+       "duration": 274,
+       "views": 23922
+      },
+      {
+       "id": "fN927yxTOYs",
+       "title": "Why Do You Want To Work Here? | Best Answer (from former CEO)",
+       "channel": "The Companies Expert",
+       "duration": 233,
+       "views": 41561
+      }
+     ]
+    },
+    {
+     "name": "Why are you leaving your job / career gap",
+     "query": "how to explain a career gap in an interview",
+     "videos": [
+      {
+       "id": "KlIUWGrCcqU",
+       "title": "How To Talk About Career Gaps During an Interview | Indeed Career Tips",
+       "channel": "Indeed",
+       "duration": 469,
+       "views": 718827
+      },
+      {
+       "id": "z6slxM4FWiw",
+       "title": "5 Tips to Discuss Career Gaps On Your Resume & In An Interview | Indeed Career Tips",
+       "channel": "Indeed",
+       "duration": 721,
+       "views": 129740
+      },
+      {
+       "id": "K-4ZUOXbxjE",
+       "title": "How to Explain Career Gap in Interview and Resume",
+       "channel": "Linda Raynier",
+       "duration": 578,
+       "views": 12605
+      },
+      {
+       "id": "N7JIcYBRk5Y",
+       "title": "How to Explain a Career Break in Interviews (With Sample Answers!)",
+       "channel": "Diksha Arora - Interview Coach",
+       "duration": 429,
+       "views": 114337
+      },
+      {
+       "id": "Mmq7vrMPUoA",
+       "title": "How to Explain Your Career Gap and Still Get Hired in 2026 | Don't Let a Gap Ruin Your Interview",
+       "channel": "Apporva arya",
+       "duration": 285,
+       "views": 6791
+      },
+      {
+       "id": "Ko22gFfBhXg",
+       "title": "How To Get A JOB In 2026 After A CAREER GAP (From An Ex-Google Engineer) | Vivek Gupta",
+       "channel": "Vivek Gupta",
+       "duration": 439,
+       "views": 52461
+      }
+     ]
+    },
+    {
+     "name": "Where do you see yourself in 5 years",
+     "query": "where do you see yourself in five years interview answer",
+     "videos": [
+      {
+       "id": "tt4TF1wqz9U",
+       "title": "Where Do You See Yourself in 5 Years? - Ideal Sample Answer",
+       "channel": "Linda Raynier",
+       "duration": 250,
+       "views": 2953566
+      },
+      {
+       "id": "n0f86_T8YZQ",
+       "title": "Where Do You See Yourself in 5 Years? | Best Answer (from former CEO)",
+       "channel": "The Companies Expert",
+       "duration": 195,
+       "views": 686711
+      },
+      {
+       "id": "drRjHnaVP48",
+       "title": "How to Answer “Where Do You See Yourself in 5 Years?” in an Interview",
+       "channel": "Self Made Millennial",
+       "duration": 561,
+       "views": 238800
+      },
+      {
+       "id": "ffHRsZ0rNDY",
+       "title": "Where Do You See Yourself In 5 Years? | Best Answer for Interview Questions | Simplilearn",
+       "channel": "Simplilearn",
+       "duration": 274,
+       "views": 183113
+      },
+      {
+       "id": "dwnnALooFEk",
+       "title": "Where Do You See Yourself in 5 Years Best Answer!",
+       "channel": "Self Made Millennial",
+       "duration": 334,
+       "views": 186670
+      },
+      {
+       "id": "-d0gRoJ5XXI",
+       "title": "WHERE DO YOU SEE YOURSELF IN 5 YEARS? (The BEST ANSWER to this TRICKY Interview Question!)",
+       "channel": "CareerVidz",
+       "duration": 386,
+       "views": 83800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "closing-interview",
+   "name": "Closing Strong",
+   "category": "HR & Behavioral",
+   "cert": "Final impression",
+   "description": "Questions to ask the interviewer, salary talk, thank-you emails and following up.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Questions to ask the interviewer",
+     "query": "best questions to ask at the end of an interview",
+     "videos": [
+      {
+       "id": "8LwveoDO_M8",
+       "title": "Questions to ask at the End of an Interview",
+       "channel": "Life Work Balance",
+       "duration": 439,
+       "views": 3450792
+      },
+      {
+       "id": "gOOFLK655y4",
+       "title": "Strategic Questions to Ask at the END of the Job Interview",
+       "channel": "Cass Thompson Career Advice",
+       "duration": 765,
+       "views": 177281
+      },
+      {
+       "id": "2u_5Lyz6TCA",
+       "title": "TOP 5 QUESTIONS TO ASK AT THE END OF AN INTERVIEW!",
+       "channel": "CareerVidz",
+       "duration": 231,
+       "views": 152461
+      },
+      {
+       "id": "Ta4o5xMxSSQ",
+       "title": "The BEST Questions To Ask At The End Of Your Job Interview",
+       "channel": "A Life After Layoff",
+       "duration": 730,
+       "views": 24620
+      },
+      {
+       "id": "YQSCldM5Y5I",
+       "title": "These 4 (Clever) QUESTIONS to ASK at End of Interview (Can Get You Hired)",
+       "channel": "Get Hired Faster | InterviewGold",
+       "duration": 616,
+       "views": 68954
+      },
+      {
+       "id": "5-cba5niZs8",
+       "title": "10 ‘INCREDIBLY POWERFUL’ QUESTIONS to ASK AN INTERVIEWER! (Do You Have Any QUESTIONS For Us?)",
+       "channel": "CareerVidz",
+       "duration": 295,
+       "views": 321821
+      }
+     ]
+    },
+    {
+     "name": "Salary expectations answer",
+     "query": "what are your salary expectations best answer",
+     "videos": [
+      {
+       "id": "WChxbBSlWnQ",
+       "title": "What are your Salary Expectations? | Best Answer (from former CEO)",
+       "channel": "The Companies Expert",
+       "duration": 301,
+       "views": 7001543
+      },
+      {
+       "id": "39QgN5XB_JE",
+       "title": "How Much Salary Do You Want? (Interview Answers) | What is your Salary Expectation?",
+       "channel": "The Urban Fight",
+       "duration": 642,
+       "views": 3294950
+      },
+      {
+       "id": "7Jv-DQasAAE",
+       "title": "What Are Your Salary Expectations? - Best Answers",
+       "channel": "A Life After Layoff",
+       "duration": 589,
+       "views": 608913
+      },
+      {
+       "id": "Qhr7Cy7YLrM",
+       "title": "How to Answer “What Are Your Salary Expectations?”",
+       "channel": "Harvard Business Review",
+       "duration": 583,
+       "views": 759135
+      },
+      {
+       "id": "1DupA1BFXco",
+       "title": "\"WHAT ARE YOUR SALARY EXPECTATIONS?\" JOB INTERVIEW QUESTION & Best Sample ANSWER!",
+       "channel": "CareerVidz",
+       "duration": 580,
+       "views": 117713
+      },
+      {
+       "id": "bjdAG1sgQG0",
+       "title": "How To Answer What Are Your Salary Expectations",
+       "channel": "Perminus Wainaina",
+       "duration": 440,
+       "views": 407954
+      }
+     ]
+    },
+    {
+     "name": "Negotiating your first IT job offer",
+     "query": "how to negotiate salary first IT job offer",
+     "videos": [
+      {
+       "id": "J30wmYgzVXM",
+       "title": "How to Negotiate Salary after Job Offer | 5 Practical Tips",
+       "channel": "Jeff Su",
+       "duration": 462,
+       "views": 910067
+      },
+      {
+       "id": "JFdv8Z8iuok",
+       "title": "How to Negotiate Salary After Job Offer | HR vs Career Coach | Salary Negotiation Techniques",
+       "channel": "upGrad",
+       "duration": 445,
+       "views": 304318
+      },
+      {
+       "id": "SjvS20YqUJ4",
+       "title": "How to Negotiate Salary After Job Offer | Show Your Value in a Counteroffer",
+       "channel": "Andrew LaCivita",
+       "duration": 473,
+       "views": 256779
+      },
+      {
+       "id": "WW8eMDPQOVY",
+       "title": "How to Handle a LOWBALL offer!  - Salary negotiation tips",
+       "channel": "A Life After Layoff",
+       "duration": 677,
+       "views": 381161
+      },
+      {
+       "id": "JObZFRd19ms",
+       "title": "How to Negotiate Salary After Job Offer | EXACT FORMULA",
+       "channel": "twrk",
+       "duration": 510,
+       "views": 21193
+      },
+      {
+       "id": "TGOCHbX6xTg",
+       "title": "Do this FIRST when you get your job offer - How to respond to a job offer and buy some time",
+       "channel": "Josh Doody",
+       "duration": 203,
+       "views": 15276
+      }
+     ]
+    },
+    {
+     "name": "Thank-you email after an interview",
+     "query": "thank you email after interview",
+     "videos": [
+      {
+       "id": "HZw-DY6ryQo",
+       "title": "How to Write a Thank You Email After the Interview & WOW Them!",
+       "channel": "Self Made Millennial",
+       "duration": 320,
+       "views": 316475
+      },
+      {
+       "id": "d-SUf-I8fXo",
+       "title": "Thank You Email After Interview 3 Step Template [With Subject Line & Example!]",
+       "channel": "Self Made Millennial",
+       "duration": 382,
+       "views": 214397
+      },
+      {
+       "id": "1K1UiGN9Q2g",
+       "title": "How to Write the Perfect Thank You Email After an Interview - (Steps for a perfect thank you email)",
+       "channel": "Ben Talks Talent - Interview Tips",
+       "duration": 718,
+       "views": 39032
+      },
+      {
+       "id": "HdZ88HljEg8",
+       "title": "How To Write a Thank You Letter After a Job Interview",
+       "channel": "Andrew LaCivita",
+       "duration": 790,
+       "views": 132853
+      },
+      {
+       "id": "gSbV3q_MMbg",
+       "title": "Write a PERFECT Interview Thank You Email!",
+       "channel": "Jeff Su",
+       "duration": 341,
+       "views": 74675
+      },
+      {
+       "id": "GVLkOWYoSd8",
+       "title": "'THANK YOU' EMAIL and LETTER FOR JOB INTERVIEWS!",
+       "channel": "CareerVidz",
+       "duration": 445,
+       "views": 47630
+      }
+     ]
+    },
+    {
+     "name": "Interview body language and confidence",
+     "query": "interview confidence tips nervous",
+     "videos": [
+      {
+       "id": "7_aAicmPB3A",
+       "title": "5 Tips to OVERCOME Interview NERVES! (How to NOT be NERVOUS in a Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 714,
+       "views": 1911648
+      },
+      {
+       "id": "lKCTS9dY4h4",
+       "title": "HOW TO BE CONFIDENT IN A JOB INTERVIEW! (11 Tips For Overcoming Interview Nerves!)",
+       "channel": "CareerVidz",
+       "duration": 745,
+       "views": 415430
+      },
+      {
+       "id": "wBJ0MUkA1cA",
+       "title": "How To Be Confident In Interviews",
+       "channel": "Dan Lok",
+       "duration": 532,
+       "views": 1967747
+      },
+      {
+       "id": "NA5_WyR6xYM",
+       "title": "Interview Confidence | 3 Steps to Feel Confident & Impress the Hiring Manager",
+       "channel": "Dr. Shadé Zahrai",
+       "duration": 479,
+       "views": 434376
+      },
+      {
+       "id": "rrdqCiXdQrg",
+       "title": "OVERCOMING INTERVIEW ANXIETY! (7 Tips For Reducing Interview Stress, Nerves & ANXIETY!)",
+       "channel": "CareerVidz",
+       "duration": 555,
+       "views": 148928
+      },
+      {
+       "id": "BKoVrqJCDQk",
+       "title": "How To Overcome Fear & Nervousness in Interview? | I Feel Nervous During an Interview, Do THIS |",
+       "channel": "The Testing Academy",
+       "duration": 237,
+       "views": 148418
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cyber-internship",
+   "name": "Landing a Cybersecurity Internship",
+   "category": "Cybersecurity Careers",
+   "cert": "Internship",
+   "description": "How students and career-changers find, apply to and win cybersecurity internships.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "How to get a cybersecurity internship",
+     "query": "how to get a cybersecurity internship",
+     "videos": [
+      {
+       "id": "vViMFjvVT9E",
+       "title": "Best Way to get Internships in Cyber Security",
+       "channel": "Bitten Tech",
+       "duration": 803,
+       "views": 70783
+      },
+      {
+       "id": "AAksD0ebyHU",
+       "title": "How to Get Cybersecurity Internships in 2026 | No Experience Needed",
+       "channel": "Meera Tamboli",
+       "duration": 625,
+       "views": 33818
+      },
+      {
+       "id": "Azuz1zgiSeE",
+       "title": "3 Ways to get a Cybersecurity Internship",
+       "channel": "Grant Collins",
+       "duration": 352,
+       "views": 21257
+      },
+      {
+       "id": "QqsAOdNOITY",
+       "title": "No Experience? How to Get Cybersecurity Internships in 2026",
+       "channel": "YourCyberStop",
+       "duration": 435,
+       "views": 20675
+      },
+      {
+       "id": "y20bOCTLPOo",
+       "title": "How to Get a Cyber Security Internship | Getting Cyber Security Experience in College/Bootcamp 2022",
+       "channel": "With Sandra",
+       "duration": 858,
+       "views": 11521
+      },
+      {
+       "id": "_r02M4ep5A0",
+       "title": "How to Get a Cybersecurity Internship in 2026 (Even as a Beginner)",
+       "channel": "WsCube Cyber Security",
+       "duration": 512,
+       "views": 6835
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity internship interview questions",
+     "query": "cybersecurity internship interview questions",
+     "videos": [
+      {
+       "id": "GQEKp32svPk",
+       "title": "TOP 50 Cybersecurity Interview Questions and Answers",
+       "channel": "Josh Madakor",
+       "duration": 4812,
+       "views": 186104
+      },
+      {
+       "id": "v0el2gamx0Q",
+       "title": "Top 30 Cyber Security Interview Questions & Answers 2025 | Cyber Security Job Interview| Intellipaat",
+       "channel": "Intellipaat",
+       "duration": 4789,
+       "views": 89478
+      },
+      {
+       "id": "5bX81rSaho8",
+       "title": "Every Cybersecurity Interview Question and Answer in 35 minutes",
+       "channel": "UnixGuy | Cyber Security and 3 more",
+       "duration": 2216,
+       "views": 74398
+      },
+      {
+       "id": "jb7T26soBo0",
+       "title": "Cyber Security Interview Questions You Must Know (Part 1)",
+       "channel": "Jon Good",
+       "duration": 647,
+       "views": 288355
+      },
+      {
+       "id": "kqnl30Q0pKQ",
+       "title": "Top 30 Cybersecurity Interview Questions [For Freshers]",
+       "channel": "Rajneesh Gupta",
+       "duration": 3032,
+       "views": 67177
+      },
+      {
+       "id": "Oxbh8pdE2gs",
+       "title": "Cyber Security Interview Questions And Answers | Cyber Security Interview Preparation | Intellipaat",
+       "channel": "Intellipaat",
+       "duration": 1081,
+       "views": 236435
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity internship with no experience",
+     "query": "cybersecurity internship no experience",
+     "videos": [
+      {
+       "id": "gwAhMiiDmCE",
+       "title": "How I Got a Cyber Security Job With No Experience",
+       "channel": "Blake White",
+       "duration": 766,
+       "views": 347019
+      },
+      {
+       "id": "TA6Ex8GhvLo",
+       "title": "No Experience? Get Cybersecurity Internships with Stipend in 2026",
+       "channel": "WsCube Cyber Security",
+       "duration": 357,
+       "views": 11907
+      },
+      {
+       "id": "WHdanHVyerg",
+       "title": "How to Get a Cybersecurity Job with NO Experience (2026 Step-by-Step)",
+       "channel": "Jake's Tech",
+       "duration": 481,
+       "views": 29224
+      },
+      {
+       "id": "zIF-aIAvS0c",
+       "title": "My Cybersecurity Internship Explained",
+       "channel": "Grant Collins",
+       "duration": 533,
+       "views": 47354
+      },
+      {
+       "id": "zbSlKmivbvk",
+       "title": "If I Wanted a Cybersecurity Internship in 2026, I'd do this",
+       "channel": "CYBERWOX",
+       "duration": 1063,
+       "views": 28985
+      },
+      {
+       "id": "oI6bkASK73M",
+       "title": "If I Wanted a Cyber Security Internship in 2025, I’d Do This",
+       "channel": "Cyber with Ben",
+       "duration": 477,
+       "views": 26451
+      }
+     ]
+    },
+    {
+     "name": "What cyber interns actually do",
+     "query": "cybersecurity intern day in the life",
+     "videos": [
+      {
+       "id": "dUjNVzzqTiA",
+       "title": "A REAL Day in the life in Cybersecurity in Under 10 Minutes!",
+       "channel": "Tech with Jono",
+       "duration": 573,
+       "views": 755031
+      },
+      {
+       "id": "j8F03zorZgk",
+       "title": "Day in the Life of a Google Cybersecurity Intern",
+       "channel": "Ansh Chandnani",
+       "duration": 330,
+       "views": 64307
+      },
+      {
+       "id": "Z_DtshOSnR8",
+       "title": "Day in the Life of a Cybersecurity Analyst | 9-5 Office Day Vlog",
+       "channel": "Vivianne Ton",
+       "duration": 300,
+       "views": 84278
+      },
+      {
+       "id": "kECGfP0i0MY",
+       "title": "A Day in the Life of a Cybersecurity Intern (9-5 Work From Home)",
+       "channel": "Cyber with Ben",
+       "duration": 573,
+       "views": 10603
+      },
+      {
+       "id": "5BFgAiPCu_4",
+       "title": "MY LIFE AS A CYBERSECURITY INTERN | Summer Internship",
+       "channel": "Anastasya",
+       "duration": 725,
+       "views": 5603
+      },
+      {
+       "id": "j-Ydom5L2os",
+       "title": "Life as a Cybersecurity Intern || Nov 2018- Jan 2019",
+       "channel": "Ethan Wei Yuxin",
+       "duration": 399,
+       "views": 3127
+      }
+     ]
+    },
+    {
+     "name": "Turning an internship into a job",
+     "query": "how to turn your internship into a full time job",
+     "videos": [
+      {
+       "id": "tzGE5bOs8TM",
+       "title": "How to turn your Summer Internship into a Full Time Offer",
+       "channel": "The Bryan Jun",
+       "duration": 608,
+       "views": 7702
+      },
+      {
+       "id": "ESOSF5uUflM",
+       "title": "How To Turn An Internship Into A Job - Internship to Full Time",
+       "channel": "Kathleen Ross",
+       "duration": 239,
+       "views": 5046
+      },
+      {
+       "id": "HU5ocYGn620",
+       "title": "From Intern to CPA | How to turn your Summer Internship to a Full time job!",
+       "channel": "S Onuma, CPA",
+       "duration": 511,
+       "views": 3481
+      },
+      {
+       "id": "sYJK7y9mu5o",
+       "title": "How to turn your internship into a job",
+       "channel": "Cass Thompson Career Advice",
+       "duration": 450,
+       "views": 2186
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cyber-interview",
+   "name": "Entry-Level Cyber Interviews",
+   "category": "Cybersecurity Careers",
+   "cert": "SOC Analyst Tier 1",
+   "description": "SOC analyst and junior security interview questions: CIA triad, ports, incident response, phishing, SIEM.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Cybersecurity interview questions",
+     "query": "cybersecurity interview questions and answers entry level",
+     "videos": [
+      {
+       "id": "GQEKp32svPk",
+       "title": "TOP 50 Cybersecurity Interview Questions and Answers",
+       "channel": "Josh Madakor",
+       "duration": 4812,
+       "views": 186104
+      },
+      {
+       "id": "v0el2gamx0Q",
+       "title": "Top 30 Cyber Security Interview Questions & Answers 2025 | Cyber Security Job Interview| Intellipaat",
+       "channel": "Intellipaat",
+       "duration": 4789,
+       "views": 89478
+      },
+      {
+       "id": "5bX81rSaho8",
+       "title": "Every Cybersecurity Interview Question and Answer in 35 minutes",
+       "channel": "UnixGuy | Cyber Security and 3 more",
+       "duration": 2216,
+       "views": 74394
+      },
+      {
+       "id": "RM3TZJOmHAM",
+       "title": "SOC Analyst (Cybersecurity) Interview Questions and Answers!",
+       "channel": "Mad Hat",
+       "duration": 339,
+       "views": 138461
+      },
+      {
+       "id": "jb7T26soBo0",
+       "title": "Cyber Security Interview Questions You Must Know (Part 1)",
+       "channel": "Jon Good",
+       "duration": 647,
+       "views": 288352
+      },
+      {
+       "id": "kqnl30Q0pKQ",
+       "title": "Top 30 Cybersecurity Interview Questions [For Freshers]",
+       "channel": "Rajneesh Gupta",
+       "duration": 3032,
+       "views": 67179
+      }
+     ]
+    },
+    {
+     "name": "SOC analyst interview questions",
+     "query": "SOC analyst interview questions and answers",
+     "videos": [
+      {
+       "id": "ukaZwBPJZFs",
+       "title": "Top 20 SOC Analyst Interview Questions 2026 | SOC Interview Questions And Answers | Intellipaat",
+       "channel": "Intellipaat",
+       "duration": 2334,
+       "views": 204864
+      },
+      {
+       "id": "YfNr1vx3lEM",
+       "title": "12 Incredible SOC Analyst Interview Questions and Answers",
+       "channel": "Simply Cyber - Gerald Auger, PhD",
+       "duration": 2288,
+       "views": 164736
+      },
+      {
+       "id": "p924hhrYEwg",
+       "title": "SOC L1 Interview Questions & Answers | L1 SOC Analyst Interview Qus & Ans | SOC Analyst L1 Interview",
+       "channel": "InfoSec Pandey",
+       "duration": 5449,
+       "views": 15827
+      },
+      {
+       "id": "EDVCe-kdpZA",
+       "title": "SOC Analyst: Top Interview Questions & Answers",
+       "channel": "ForeverAnonymous",
+       "duration": 901,
+       "views": 65972
+      },
+      {
+       "id": "XQC_t7uplBo",
+       "title": "SOC Analyst Mock Interview | Real Incidents, Real Pressure, Real Learning",
+       "channel": "Cybervie - Ai Engeering | Cybersecurity Training",
+       "duration": 1892,
+       "views": 115803
+      },
+      {
+       "id": "Erjf0RT2O9s",
+       "title": "Top SOC Analyst INTERVIEW Questions",
+       "channel": "ForeverAnonymous",
+       "duration": 1658,
+       "views": 26907
+      }
+     ]
+    },
+    {
+     "name": "Incident response questions",
+     "query": "incident response interview questions",
+     "videos": [
+      {
+       "id": "dagb12kvr8M",
+       "title": "Incident Response Interview Questions and Answers| Part 1| Cybersecurity Incident Response Interview",
+       "channel": "CyberPlatter",
+       "duration": 2376,
+       "views": 27928
+      },
+      {
+       "id": "sNzy35INjxA",
+       "title": "Cyber Security Interview Questions and Answers | Vulnerabilities and Incident Response",
+       "channel": "Josh Madakor",
+       "duration": 601,
+       "views": 27490
+      },
+      {
+       "id": "WfEl66W65Mk",
+       "title": "Incident Responder Interview Questions and Answers",
+       "channel": "LetsDefend",
+       "duration": 496,
+       "views": 16862
+      },
+      {
+       "id": "_2SEFvceDE8",
+       "title": "Scenario Based SOC Analyst Interview Questions and Answers | Part 1 | Security Analysts | SOC| Cyber",
+       "channel": "CyberPlatter",
+       "duration": 1552,
+       "views": 71066
+      },
+      {
+       "id": "2zcISSZcn7k",
+       "title": "ServiceNow Incident Management Mock Interview 2024 | ServiceNow Incident Interview Questions",
+       "channel": "ServiceNow Interview Guide",
+       "duration": 552,
+       "views": 45305
+      },
+      {
+       "id": "Ojnx1dVyxnI",
+       "title": "Incident management interview questions & Answers - 100% Asked  #incidentmanagement #support",
+       "channel": "IT wale baba ",
+       "duration": 1164,
+       "views": 16482
+      }
+     ]
+    },
+    {
+     "name": "Phishing analysis walkthrough",
+     "query": "phishing email analysis SOC analyst",
+     "videos": [
+      {
+       "id": "k7HeshxhwPk",
+       "title": "Cybersecurity SOC Analyst Lab - Email Analysis (Phishing)",
+       "channel": "MyDFIR",
+       "duration": 1533,
+       "views": 82001
+      },
+      {
+       "id": "EjY26pq9yME",
+       "title": "Mastering Phishing Email Analysis: Incident Response",
+       "channel": "SIEM XPERT",
+       "duration": 6990,
+       "views": 66524
+      },
+      {
+       "id": "o-935Oep7Cg",
+       "title": "SOC Analyst Phishing Email Analysis Tutorial",
+       "channel": "Sohail Ershadi | Cyberxcel",
+       "duration": 1812,
+       "views": 14438
+      },
+      {
+       "id": "6SyNLttjMA0",
+       "title": "SOC Analyst Project: Phishing Email Investigation with Threat Intel (Full Walkthrough)",
+       "channel": "MyFirstHack | Sarvesh Murali",
+       "duration": 2634,
+       "views": 6053
+      },
+      {
+       "id": "1bue2RWrFvA",
+       "title": "Phishing Email Analysis | SOC Analyst Training",
+       "channel": "iMentor",
+       "duration": 392,
+       "views": 14595
+      },
+      {
+       "id": "p3MHmBMi3W4",
+       "title": "How SOC Analysts Spot Phishing Emails (Real Examples)",
+       "channel": "Meera Tamboli",
+       "duration": 993,
+       "views": 3600
+      }
+     ]
+    },
+    {
+     "name": "SIEM basics for interviews",
+     "query": "SIEM explained SOC analyst beginner",
+     "videos": [
+      {
+       "id": "LbR5cqqaFVk",
+       "title": "Splunk SIEM Crash Course | Free Spunk Training for Security Analyst",
+       "channel": "Rajneesh Gupta",
+       "duration": 5367,
+       "views": 357114
+      },
+      {
+       "id": "QT81wcuoRFY",
+       "title": "This is a FREE Cybersecurity SIEM Lab in UNDER 15 minutes | SOC ANALYST",
+       "channel": "The Social Dork | Cyber Security",
+       "duration": 929,
+       "views": 129561
+      },
+      {
+       "id": "NavTtIPiRR0",
+       "title": "Full SOC Analyst Course for Beginners (Everything You Need to Get Hired)",
+       "channel": "MyFirstHack | Sarvesh Murali",
+       "duration": 3601,
+       "views": 82100
+      },
+      {
+       "id": "TlB-vGW-xLQ",
+       "title": "how to CORRECTLY read logs as a Cybersecurity SOC Analyst",
+       "channel": "Tech with Jono",
+       "duration": 510,
+       "views": 151908
+      },
+      {
+       "id": "DS70_6YuHFg",
+       "title": "SOC Tools Explained: SIEM, EDR, XDR, SOAR & More",
+       "channel": "Mohd Maaz",
+       "duration": 973,
+       "views": 8152
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cyber-path",
+   "name": "Help Desk to Cybersecurity",
+   "category": "Cybersecurity Careers",
+   "cert": "Career roadmap",
+   "description": "The realistic path: help desk → certs + home lab → SOC or security role. What to build while you work.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Help desk to cybersecurity",
+     "query": "help desk to cybersecurity career path",
+     "videos": [
+      {
+       "id": "2MvT63eZfp0",
+       "title": "Practical Help Desk - Learn IT Fundamentals in 9 Hours",
+       "channel": "The Cyber Mentors",
+       "duration": 33800,
+       "views": 235654
+      },
+      {
+       "id": "9ToPSG1PbaE",
+       "title": "From Help Desk to Cybersecurity: My Career Path",
+       "channel": "Security Unfiltered Podcast",
+       "duration": 223,
+       "views": 18459
+      },
+      {
+       "id": "3UCY7AGZ6Z4",
+       "title": "How to Get Your First GovTech Role (Help Desk/IT Support/Cybersecurity)",
+       "channel": "Symoné B. Tech",
+       "duration": 1307,
+       "views": 49605
+      },
+      {
+       "id": "YTNeCby_-WU",
+       "title": "Help Desk to Cybersecurity: The Exact Roadmap (2026)",
+       "channel": "Luke Gough",
+       "duration": 1028,
+       "views": 2686
+      },
+      {
+       "id": "6QSoDChR-nw",
+       "title": "Every Cybersecurity Rank Explained: Help Desk to CISO",
+       "channel": "Tech with Jono",
+       "duration": 546,
+       "views": 2398
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity home lab for your resume",
+     "query": "cybersecurity home lab for resume beginners",
+     "videos": [
+      {
+       "id": "g5JL2RIbThM",
+       "title": "Cyber Home Lab from ZERO and Catch Attackers! Free, Easy, and REAL (Microsoft Sentinel 2025)",
+       "channel": "Josh Madakor",
+       "duration": 3760,
+       "views": 131540
+      },
+      {
+       "id": "izmCJlJEvQw",
+       "title": "Build Your Own Cybersecurity Lab at Home (For FREE)",
+       "channel": "With Sandra",
+       "duration": 514,
+       "views": 519028
+      },
+      {
+       "id": "N0dEC1nuWCQ",
+       "title": "EASY CYBERSECURITY Home Lab to get you HIRED - SafeLine Web Application Firewall",
+       "channel": "The Social Dork | Cyber Security",
+       "duration": 2312,
+       "views": 107175
+      },
+      {
+       "id": "aeXGBxDewCY",
+       "title": "Build your Cyber security Lab at Home in 15 minutes (Only one laptop needed)",
+       "channel": "The Social Dork | Cyber Security",
+       "duration": 554,
+       "views": 212179
+      },
+      {
+       "id": "RqZSwEDXg_A",
+       "title": "Home Lab Setup for Beginners - Everything You Need To Get Started",
+       "channel": "HillPhantom",
+       "duration": 616,
+       "views": 424208
+      },
+      {
+       "id": "QN_7pngcw6o",
+       "title": "How to build a Beginner cyber home lab using ONE LAPTOP only!",
+       "channel": "The Social Dork | Cyber Security",
+       "duration": 488,
+       "views": 63492
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity portfolio projects",
+     "query": "cybersecurity portfolio projects beginners",
+     "videos": [
+      {
+       "id": "tGv9jHw--DM",
+       "title": "5 Cybersecurity Portfolio Projects in 5 Minutes",
+       "channel": "Mad Hat",
+       "duration": 302,
+       "views": 201188
+      },
+      {
+       "id": "mtVUHLUPzZI",
+       "title": "20 God-Tier Cybersecurity Projects That Will Get You Hired",
+       "channel": "Mad Hat",
+       "duration": 1248,
+       "views": 141621
+      },
+      {
+       "id": "XvHi5aJmGpc",
+       "title": "10 Cybersecurity Projects That'll Make You DANGEROUSLY Smart",
+       "channel": "CyberFlow",
+       "duration": 482,
+       "views": 177708
+      },
+      {
+       "id": "p59B-I67yf8",
+       "title": "Create a Cybersecurity Portfolio on Github (GUIDE)",
+       "channel": "MyDFIR",
+       "duration": 890,
+       "views": 111561
+      },
+      {
+       "id": "EI1ly8fzSmw",
+       "title": "5 Projects That Got Me Hired in Cybersecurity",
+       "channel": "Cyb3rMaddy",
+       "duration": 592,
+       "views": 90696
+      },
+      {
+       "id": "crZHtSubXdU",
+       "title": "5 Cybersecurity Portfolio Projects That Get Interviews",
+       "channel": "Luke Gough",
+       "duration": 597,
+       "views": 8476
+      }
+     ]
+    },
+    {
+     "name": "TryHackMe to get a job",
+     "query": "tryhackme get a job cybersecurity",
+     "videos": [
+      {
+       "id": "h55R_lbIaeU",
+       "title": "How to Get Your First Cybersecurity Job in 2026",
+       "channel": "Bitten Tech",
+       "duration": 1027,
+       "views": 101596
+      },
+      {
+       "id": "vyvOeu3koxo",
+       "title": "How to Get Your First Cyber security Job in 2026 | TryHackMe",
+       "channel": "TryHackMe and EVA BENN | CYBERSECURITY | AI ",
+       "duration": 998,
+       "views": 14786
+      },
+      {
+       "id": "HPF8y_gDP7w",
+       "title": "Start Your Cybersecurity Career with TryHackMe",
+       "channel": "The Cyber Mentors",
+       "duration": 609,
+       "views": 78005
+      },
+      {
+       "id": "TyPzaC3vFAQ",
+       "title": "TryHackMe's NEW Cyber Security 101 Certification | Why Get The SEC1",
+       "channel": "The Bearded I.T. Dad",
+       "duration": 558,
+       "views": 8371
+      },
+      {
+       "id": "y0Caj7LL6nk",
+       "title": "Get Started in Cybersecurity with TryHackMe",
+       "channel": "Eric Parker",
+       "duration": 918,
+       "views": 7987
+      },
+      {
+       "id": "jRQRhTdw5so",
+       "title": "SOC Analyst Roadmap: From Beginner to Job Ready in 2026 | TryHackMe",
+       "channel": "TryHackMe and Haxxy",
+       "duration": 739,
+       "views": 15015
+      }
+     ]
+    },
+    {
+     "name": "Which certifications to get first",
+     "query": "best entry level IT certifications to get hired",
+     "videos": [
+      {
+       "id": "rQiuO_TtpEw",
+       "title": "Best Entry Level IT Certifications",
+       "channel": "CBT Nuggets",
+       "duration": 267,
+       "views": 10669
+      },
+      {
+       "id": "cAUMG1F1xTM",
+       "title": "5 High Paying certifications to land entry level remote jobs",
+       "channel": "The ByteWise",
+       "duration": 186,
+       "views": 3159
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity roadmap",
+     "query": "cybersecurity roadmap for beginners",
+     "videos": [
+      {
+       "id": "b12JrM-6DBY",
+       "title": "How I Would Learn Cyber Security if I Could Start Over in 2025 (Beginner Roadmap)",
+       "channel": "Cyber with Ben",
+       "duration": 472,
+       "views": 1157472
+      },
+      {
+       "id": "v7BNtpw53AA",
+       "title": "The Complete Cybersecurity Roadmap: Land a Cybersecurity Job in 10 Months",
+       "channel": "Programming with Mosh",
+       "duration": 354,
+       "views": 871476
+      },
+      {
+       "id": "fgbS3t8x25Q",
+       "title": "Cybersecurity Roadmap 2026: From Beginner to Your First Cybersecurity Job (FREE)",
+       "channel": "Meera Tamboli",
+       "duration": 2239,
+       "views": 185303
+      },
+      {
+       "id": "U-mAqnc6ZkI",
+       "title": "Complete CyberSecurity Roadmap 2026 for Beginners | No coding required",
+       "channel": "Sheryians Cyber School ™",
+       "duration": 823,
+       "views": 312663
+      },
+      {
+       "id": "6_zqDJ9KvZ0",
+       "title": "The Only Cybersecurity Roadmap You Need for 2026",
+       "channel": "Tech with Jono",
+       "duration": 468,
+       "views": 236143
+      },
+      {
+       "id": "5xWnmUEi1Qw",
+       "title": "the hacker’s roadmap (how to get started in IT in 2025)",
+       "channel": "NetworkChuck",
+       "duration": 2030,
+       "views": 1732679
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "it-resume",
+   "name": "IT Resume & LinkedIn",
+   "category": "Resume & Job Search",
+   "cert": "Get the interview",
+   "description": "Resumes and LinkedIn profiles that get past ATS filters and get you called for help desk and cyber roles.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "IT resume with no experience",
+     "query": "IT resume no experience help desk",
+     "videos": [
+      {
+       "id": "IzGOD77eymo",
+       "title": "Break into IT Help Desk in 30 Days | No Experience | No Certs",
+       "channel": "IT Edge Network",
+       "duration": 1309,
+       "views": 148444
+      },
+      {
+       "id": "gZYk5pUzXyg",
+       "title": "How To Get A Help Desk Job With No Experience In 2026",
+       "channel": "BigBroTECH",
+       "duration": 853,
+       "views": 62977
+      },
+      {
+       "id": "WwYwQyTOiOk",
+       "title": "IT Helpdesk Interview Questions and Answers (2026) – Get Hired With No Experience",
+       "channel": "Jake's Tech",
+       "duration": 273,
+       "views": 189481
+      },
+      {
+       "id": "EFa1H-ncDJs",
+       "title": "IT: How to Build an IT Resume With No Experience (Real Talk)",
+       "channel": "Kevtech IT Support",
+       "duration": 1242,
+       "views": 11063
+      },
+      {
+       "id": "9hqwigAkNqQ",
+       "title": "How to Start an IT Career in 2025 (No Degree, No Experience Needed)",
+       "channel": "Jake's Tech",
+       "duration": 402,
+       "views": 59767
+      },
+      {
+       "id": "8YGPFYXKrm4",
+       "title": "How I’d Get an IT Job in 2026 (No Experience, No Hype)",
+       "channel": "IT Edge Network",
+       "duration": 577,
+       "views": 28183
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity resume tips",
+     "query": "cybersecurity resume tips entry level",
+     "videos": [
+      {
+       "id": "Xtq55KDDFMU",
+       "title": "TOP 5 MUST HAVES in an Entry-Level Cybersecurity Resume",
+       "channel": "CYBERWOX",
+       "duration": 471,
+       "views": 38919
+      },
+      {
+       "id": "-PDoj9gXQgk",
+       "title": "The Best Entry Level Cybersecurity Resume To Start Your Career",
+       "channel": "CYBERWOX",
+       "duration": 886,
+       "views": 22031
+      },
+      {
+       "id": "W24CVVu7Gaw",
+       "title": "Crafting an Effective Entry-Level Cybersecurity Resume",
+       "channel": "MyDFIR",
+       "duration": 319,
+       "views": 6123
+      },
+      {
+       "id": "eFbBbcJeRdU",
+       "title": "GOD Tier Cybersecurity Resume For $0",
+       "channel": "Josh Madakor",
+       "duration": 707,
+       "views": 82484
+      },
+      {
+       "id": "mhMVqwl_lfw",
+       "title": "Give me 9min, and I'll improve your Cyber Security Resume By 187%",
+       "channel": "UnixGuy | Cyber Security",
+       "duration": 559,
+       "views": 36471
+      },
+      {
+       "id": "xGhuWctPXT0",
+       "title": "How to Avoid These Cybersecurity Resume Mistakes",
+       "channel": "The Cyber Mentors",
+       "duration": 594,
+       "views": 6369
+      }
+     ]
+    },
+    {
+     "name": "Beat the ATS",
+     "query": "how to beat applicant tracking system resume",
+     "videos": [
+      {
+       "id": "DksA_vF84JA",
+       "title": "A Guide to Applicant Tracking Systems | Resume Tips | Indeed Career Tips",
+       "channel": "Indeed",
+       "duration": 398,
+       "views": 221614
+      },
+      {
+       "id": "a43Je1KQY3s",
+       "title": "How To Write An Impressive ATS-Friendly Resume in 2026! A Guide To Applicant Tracking Systems!",
+       "channel": "Professor Heather Austin",
+       "duration": 845,
+       "views": 179897
+      },
+      {
+       "id": "XHWjfwb0TaE",
+       "title": "How to beat applicant tracking systems in 2021 (10 Ways)",
+       "channel": "Jobscan",
+       "duration": 341,
+       "views": 111519
+      },
+      {
+       "id": "nUlomY7RsIg",
+       "title": "\"Beat the ATS\"? They Lied | Ex-Google Recruiter Reveals the Resume Truth",
+       "channel": "Farah Sharghi",
+       "duration": 1376,
+       "views": 416078
+      },
+      {
+       "id": "qW2YwaMbhxg",
+       "title": "How to beat the applicant tracking system in 2023 (UPDATED)",
+       "channel": "CareerShakers",
+       "duration": 472,
+       "views": 56534
+      },
+      {
+       "id": "nrvbXFNAk3I",
+       "title": "THE PERFECT RESUME TO BEAT THE ATS IN 2026 | FREE TEMPLATE INSIDE!",
+       "channel": "Professor Heather Austin",
+       "duration": 649,
+       "views": 248061
+      }
+     ]
+    },
+    {
+     "name": "LinkedIn profile for IT jobs",
+     "query": "linkedin profile tips IT jobs",
+     "videos": [
+      {
+       "id": "B4OhuzwLc9o",
+       "title": "5 MUST-KNOW LinkedIn Profile Tips for Job Seekers!",
+       "channel": "Jeff Su",
+       "duration": 491,
+       "views": 2236635
+      },
+      {
+       "id": "A5yLk6JnTV0",
+       "title": "5 Steps for Super Optimizing LinkedIn Profile and Win Remote Jobs Today | LinkedIn Tips for Work",
+       "channel": "Hisham Sarwar",
+       "duration": 595,
+       "views": 159492
+      },
+      {
+       "id": "qCAHgny6a4Q",
+       "title": "I Worked at LinkedIn. Here’s How to Fix Your Profile.",
+       "channel": "Tiger Sisters",
+       "duration": 2258,
+       "views": 473948
+      },
+      {
+       "id": "9JfGZDELezw",
+       "title": "LinkedIn Profile for Freshers | Tips that will get you a JOB | తెలుగులో",
+       "channel": "Swaroop Talks",
+       "duration": 941,
+       "views": 253819
+      },
+      {
+       "id": "Fk3cU96bdok",
+       "title": "5 Linkedin Profile Tips to Get a Data Analyst Job",
+       "channel": "Stefanovic",
+       "duration": 512,
+       "views": 136788
+      },
+      {
+       "id": "hwz7Sjk1A-k",
+       "title": "How to Use LinkedIn for Jobs | Complete LinkedIn Guide for Freshers",
+       "channel": "Brototype Malayalam",
+       "duration": 1756,
+       "views": 112631
+      }
+     ]
+    },
+    {
+     "name": "Transferable skills from customer service",
+     "query": "transferable skills customer service to IT resume",
+     "videos": [
+      {
+       "id": "5Uo5mZi0j3k",
+       "title": "Resume Training - Use ChatGPT to identify Transferable Skills on Your Resume",
+       "channel": "Your IT Career with Dr. Peju",
+       "duration": 912,
+       "views": 1321
+      },
+      {
+       "id": "GnmhOQ0ErHs",
+       "title": "1000 Resumes - One Job - Video 6: Transferable Skills",
+       "channel": "MediaMediaInc",
+       "duration": 321,
+       "views": 711
+      },
+      {
+       "id": "eWBa9oA-2k8",
+       "title": "Reimagining Your Resume: Highlighting Transferable Skills in Interview Documents",
+       "channel": "Teachers College, Columbia University",
+       "duration": 3550,
+       "views": 130
+      },
+      {
+       "id": "xr0Nqj3xcRc",
+       "title": "WRITING A RESUME WITH NO EXPERIENCE | Use Transferable Skills to Score an Interview",
+       "channel": "Master the Job Search",
+       "duration": 271,
+       "views": 457
+      },
+      {
+       "id": "Yxn1TiYDFLQ",
+       "title": "Career Change Resume: How to Find and Present Transferable Skills (With Example)",
+       "channel": "ResumeBoost AI",
+       "duration": 361,
+       "views": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "job-search",
+   "name": "Finding Tech Jobs",
+   "category": "Resume & Job Search",
+   "cert": "Apply smarter",
+   "description": "Where to look, how to apply, and how to network your way into your first tech job.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "How to get your first IT job",
+     "query": "how to get your first IT job",
+     "videos": []
+    },
+    {
+     "name": "Where to find remote IT jobs",
+     "query": "where to find remote IT jobs",
+     "videos": [
+      {
+       "id": "JEZyQYbB55Y",
+       "title": "7 Boring But High Paying Remote Jobs (Always Hiring in 2026)",
+       "channel": "Mark Tilbury",
+       "duration": 1155,
+       "views": 2174916
+      },
+      {
+       "id": "IMgFGQ5G31Y",
+       "title": "How to find remote jobs with no experience | work remotely in 2026 👩🏻‍💻🌴",
+       "channel": "Iris Tabea",
+       "duration": 407,
+       "views": 346946
+      },
+      {
+       "id": "_m-rlZFwy-g",
+       "title": "I Cracked \"How To Find Remote Jobs\" | Not through any Job Portal",
+       "channel": "Abhishek.Veeramalla",
+       "duration": 517,
+       "views": 336475
+      },
+      {
+       "id": "8B9pPA2urlQ",
+       "title": "How to Find Remote IT Jobs (Entry Level) | Strategies and Sample Resume Inside!",
+       "channel": "Josh Madakor",
+       "duration": 583,
+       "views": 55702
+      },
+      {
+       "id": "Gegs3fs1HfI",
+       "title": "Top 3 Websites to Find Real Remote Jobs (No Scams, High Pay)",
+       "channel": "FrontLinesMedia",
+       "duration": 315,
+       "views": 39748
+      },
+      {
+       "id": "0DD4ie1cJtM",
+       "title": "How to Find Remote Jobs: Your Ultimate Guide",
+       "channel": "Teal",
+       "duration": 467,
+       "views": 39371
+      }
+     ]
+    },
+    {
+     "name": "Networking and LinkedIn outreach",
+     "query": "how to network for a job on linkedin",
+     "videos": [
+      {
+       "id": "Q41b3OBcE0c",
+       "title": "How to Network on LinkedIn & Land a New Job FAST (without being annoying)",
+       "channel": "AdviceWithErin",
+       "duration": 922,
+       "views": 178252
+      },
+      {
+       "id": "7uH7_DThtX0",
+       "title": "Top 3 Tips on Using LinkedIn to Land a Job",
+       "channel": "Alex The Analyst",
+       "duration": 410,
+       "views": 400023
+      },
+      {
+       "id": "Pe5O3POTQEA",
+       "title": "LinkedIn Networking Tips (How To Cold Message and Build Authentic Connections)",
+       "channel": "Markell Baldwin",
+       "duration": 561,
+       "views": 79091
+      },
+      {
+       "id": "xM03AguMm4E",
+       "title": "LinkedIn Secrets That Turn You Into a Job Magnet in 2025",
+       "channel": "Emily Durham",
+       "duration": 639,
+       "views": 72859
+      },
+      {
+       "id": "5TjtZWOZLs0",
+       "title": "How to Network on LinkedIn to Access the Hidden Job Market",
+       "channel": "Ben Talks Talent - Interview Tips",
+       "duration": 374,
+       "views": 4351
+      },
+      {
+       "id": "ahsvBfBUSJo",
+       "title": "How to Network on Linkedin to Land the Job – 3 steps",
+       "channel": "Kristen Zavo, Find Your Job Joy",
+       "duration": 575,
+       "views": 3988
+      }
+     ]
+    },
+    {
+     "name": "Recruiters and staffing agencies in IT",
+     "query": "IT staffing agency recruiter tips",
+     "videos": [
+      {
+       "id": "7L8mcGMe2h4",
+       "title": "How to Ace your interview at a Recruitment Staffing Agency!! Tips Explained",
+       "channel": "Recruiter Preston",
+       "duration": 426,
+       "views": 16209
+      },
+      {
+       "id": "FsLF-zY8HJQ",
+       "title": "How to Start a Staffing and Recruiting Business From Scratch",
+       "channel": "Recruitemy",
+       "duration": 890,
+       "views": 109616
+      },
+      {
+       "id": "EjNrRHKo3ME",
+       "title": "How to Find and close Recruiting Clients for your Recruiting Agency?",
+       "channel": "Recruiter Preston",
+       "duration": 590,
+       "views": 72070
+      },
+      {
+       "id": "oEeDcYjnCso",
+       "title": "Recruiting Agency vs Staffing Agency. What is the Difference?!",
+       "channel": "Recruiter Preston",
+       "duration": 678,
+       "views": 14597
+      },
+      {
+       "id": "AU2xtr2EtxM",
+       "title": "Insider Tips For Staffing & Recruiting Sales & Business Development",
+       "channel": "Sales Feed",
+       "duration": 731,
+       "views": 13401
+      },
+      {
+       "id": "TL65Rvlo31o",
+       "title": "5 TIPS to be a BETTER RECRUITER !",
+       "channel": "Recruiter Preston",
+       "duration": 1039,
+       "views": 21774
+      }
+     ]
+    },
+    {
+     "name": "Job search mistakes",
+     "query": "job search mistakes to avoid IT",
+     "videos": [
+      {
+       "id": "7ygRM9SpYeI",
+       "title": "8 Job Search Mistakes To Avoid",
+       "channel": "Work It Daily",
+       "duration": 1252,
+       "views": 8521
+      },
+      {
+       "id": "1KEbiqRWOkA",
+       "title": "7 Mistakes to Avoid During Your Data Analyst Job Search",
+       "channel": "Alex The Analyst",
+       "duration": 714,
+       "views": 20598
+      },
+      {
+       "id": "uN_JXOV8E_Y",
+       "title": "NEVER make these Job Search Mistakes | The ULTIMATE GUIDE",
+       "channel": "Cass Thompson Career Advice",
+       "duration": 2618,
+       "views": 11430
+      },
+      {
+       "id": "iwd89VeDzEk",
+       "title": "Job Search Tips (Part 1): Common Job Search Mistakes",
+       "channel": "Snagajob",
+       "duration": 284,
+       "views": 26278
+      },
+      {
+       "id": "_5xUFG_Eanw",
+       "title": "How to avoid these common mistakes in the job search process",
+       "channel": "CBS Mornings",
+       "duration": 214,
+       "views": 3137
+      },
+      {
+       "id": "6Jpf9iKGsdg",
+       "title": "6 HUGE JOB SEARCH TIME WASTERS | JOB SEARCH MISTAKES TO AVOID TO SAVE YOUR SANITY AND GET HIRED!",
+       "channel": "Kamara Toffolo",
+       "duration": 570,
+       "views": 2797
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mock-interviews",
+   "name": "Watch Mock Interviews",
+   "category": "Mock Interviews",
+   "cert": "See it done",
+   "description": "Full mock interviews you can watch and pause — answer each question yourself before the candidate does.",
+   "bonus": false,
+   "topics": [
+    {
+     "name": "Help desk mock interview",
+     "query": "help desk mock interview",
+     "videos": [
+      {
+       "id": "iWrloop_NHs",
+       "title": "TOP 40 HELP DESK INTERVIEW QUESTION AND ANSWERS",
+       "channel": "cobuman",
+       "duration": 2926,
+       "views": 226483
+      },
+      {
+       "id": "DvSeZbnpuwU",
+       "title": "Fresher Service desk Mock Interview | Interview preparation | Technical QnA by callmepandeyji",
+       "channel": "Callme Pandey Ji",
+       "duration": 1411,
+       "views": 52573
+      },
+      {
+       "id": "2ZbFQr1I2I8",
+       "title": "IT HELP DESK Interview Questions & Answers! (How to PASS an IT HELP DESK SUPPORT Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 991,
+       "views": 90046
+      },
+      {
+       "id": "ayKWMgLvwaI",
+       "title": "Service Desk Mock interview || Preparation || Technical Questions and Answers #servicedesk",
+       "channel": "Callme Pandey Ji",
+       "duration": 1892,
+       "views": 12731
+      },
+      {
+       "id": "QI-78Jyt940",
+       "title": "Top 20 Desktop Support and Help Desk Interview Questions with Answers Complete Guide",
+       "channel": "cobuman",
+       "duration": 668,
+       "views": 41997
+      },
+      {
+       "id": "oDW5D2S_xog",
+       "title": "7 Real IT Help Desk Interview Questions I Ask as a Hiring Manager",
+       "channel": "IT Edge Network",
+       "duration": 296,
+       "views": 35889
+      }
+     ]
+    },
+    {
+     "name": "IT support mock interview",
+     "query": "IT support mock interview",
+     "videos": [
+      {
+       "id": "OTtQKXdFnME",
+       "title": "IT: Mock Interviews (Tech Soft Skill Questions)",
+       "channel": "Kevtech IT Support",
+       "duration": 7041,
+       "views": 56605
+      },
+      {
+       "id": "Tw8fLnF4UNM",
+       "title": "IT SUPPORT Interview Questions and ANSWERS! (How to PASS an IT Technical Support Job Interview!)",
+       "channel": "CareerVidz",
+       "duration": 601,
+       "views": 342539
+      },
+      {
+       "id": "ZVWadzJwviM",
+       "title": "Live interview for IT Support Engineer related Job | QnA for IT Related Job",
+       "channel": "Raymond Roshan",
+       "duration": 241,
+       "views": 271354
+      },
+      {
+       "id": "jnllPn-m3PI",
+       "title": "Technical Support Mock interview || Preparation || Technical Questions and Answers #servicedesk",
+       "channel": "Callme Pandey Ji",
+       "duration": 1457,
+       "views": 45146
+      },
+      {
+       "id": "YEydEK_PBGU",
+       "title": "IT Support Interview Questions and Answers for 2026",
+       "channel": "CareerGuide",
+       "duration": 935,
+       "views": 86746
+      },
+      {
+       "id": "WwYwQyTOiOk",
+       "title": "IT Helpdesk Interview Questions and Answers (2026) – Get Hired With No Experience",
+       "channel": "Jake's Tech",
+       "duration": 273,
+       "views": 189481
+      }
+     ]
+    },
+    {
+     "name": "SOC analyst mock interview",
+     "query": "SOC analyst mock interview",
+     "videos": [
+      {
+       "id": "XQC_t7uplBo",
+       "title": "SOC Analyst Mock Interview | Real Incidents, Real Pressure, Real Learning",
+       "channel": "Cybervie - Ai Engeering | Cybersecurity Training",
+       "duration": 1892,
+       "views": 115803
+      },
+      {
+       "id": "eUlD63RbCnc",
+       "title": "SOC Analyst Mock Interview - 7 | Real Incidents, Real Pressure, Real Learning",
+       "channel": "Cybervie - Ai Engeering | Cybersecurity Training",
+       "duration": 1942,
+       "views": 22893
+      },
+      {
+       "id": "DeVSPlTPtWo",
+       "title": "SOC Analyst Mock Interview ( Part - 8 )  | Real Incidents, Real Pressure, Real Learning",
+       "channel": "Cybervie - Ai Engeering | Cybersecurity Training",
+       "duration": 2268,
+       "views": 9842
+      },
+      {
+       "id": "RM3TZJOmHAM",
+       "title": "SOC Analyst (Cybersecurity) Interview Questions and Answers!",
+       "channel": "Mad Hat",
+       "duration": 339,
+       "views": 138455
+      },
+      {
+       "id": "Erjf0RT2O9s",
+       "title": "Top SOC Analyst INTERVIEW Questions",
+       "channel": "ForeverAnonymous",
+       "duration": 1658,
+       "views": 26907
+      },
+      {
+       "id": "fWJc9rPprSs",
+       "title": "Top 20 SOC Analyst L1 Interview Questions | Direct QnA",
+       "channel": "Rajneesh Gupta",
+       "duration": 1956,
+       "views": 21063
+      }
+     ]
+    },
+    {
+     "name": "Cybersecurity mock interview",
+     "query": "cybersecurity mock interview entry level",
+     "videos": [
+      {
+       "id": "p6E1PQtQIow",
+       "title": "Complete GRC Entry-Level Interview Questions and Answers",
+       "channel": "Simply Cyber - Gerald Auger, PhD",
+       "duration": 4644,
+       "views": 108631
+      },
+      {
+       "id": "dQ2XnkBJNyw",
+       "title": "How to Ace Your Entry Level Cyber Security Job Interview (Complete Guide)",
+       "channel": "Cyber with Ben",
+       "duration": 1900,
+       "views": 19753
+      },
+      {
+       "id": "v0el2gamx0Q",
+       "title": "Top 30 Cyber Security Interview Questions & Answers 2025 | Cyber Security Job Interview| Intellipaat",
+       "channel": "Intellipaat",
+       "duration": 4789,
+       "views": 89478
+      },
+      {
+       "id": "k5Z_7HBIJY8",
+       "title": "Freshers Mock Interview | Cyber Security Interview for Freshers | Realistic Scenario-Based Q&A",
+       "channel": "CRAW SECURITY ",
+       "duration": 592,
+       "views": 142241
+      },
+      {
+       "id": "5bX81rSaho8",
+       "title": "Every Cybersecurity Interview Question and Answer in 35 minutes",
+       "channel": "UnixGuy | Cyber Security and 3 more",
+       "duration": 2216,
+       "views": 74398
+      },
+      {
+       "id": "jb7T26soBo0",
+       "title": "Cyber Security Interview Questions You Must Know (Part 1)",
+       "channel": "Jon Good",
+       "duration": 647,
+       "views": 288355
+      }
+     ]
+    },
+    {
+     "name": "Behavioral mock interview",
+     "query": "behavioral mock interview STAR",
+     "videos": [
+      {
+       "id": "uQEuo7woEEk",
+       "title": "STAR INTERVIEW QUESTIONS & ANSWERS! (The STAR TECHNIQUE for Behavioural Interview Questions!)",
+       "channel": "CareerVidz",
+       "duration": 670,
+       "views": 1089077
+      },
+      {
+       "id": "ZSSID5mp93o",
+       "title": "Answering Behavioral Interview Questions Using the STAR Method",
+       "channel": "Self Made Millennial",
+       "duration": 522,
+       "views": 872494
+      },
+      {
+       "id": "2uM7gYuOvr4",
+       "title": "BEHAVIOURAL Interview Questions & Answers! (The STAR Technique for Behavioral Interview Questions!)",
+       "channel": "CareerVidz",
+       "duration": 914,
+       "views": 772470
+      },
+      {
+       "id": "WdyiUe7_3cA",
+       "title": "Answering behavioral interview questions is shockingly uncomplicated",
+       "channel": "Matt Huang",
+       "duration": 1902,
+       "views": 1059763
+      },
+      {
+       "id": "tXhHX2IJ0xw",
+       "title": "Behavioral Mock Interview for Product Interviews: REAL Stories!",
+       "channel": "Dianna Yau",
+       "duration": 1771,
+       "views": 140480
+      },
+      {
+       "id": "CAda15Tawlg",
+       "title": "Behavioral Interview: Common Questions Broken Down by Ex-Meta & Amazon Senior Managers",
+       "channel": "Hello Interview",
+       "duration": 4009,
+       "views": 230633
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
