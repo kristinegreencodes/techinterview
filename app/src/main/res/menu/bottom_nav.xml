@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_courses" android:icon="@drawable/ic_courses" android:title="Videos"/>
+    <item android:id="@+id/nav_practice" android:icon="@drawable/ic_practice" android:title="Practice"/>
+    <item android:id="@+id/nav_answers" android:icon="@drawable/ic_qa" android:title="Answers"/>
+    <item android:id="@+id/nav_saved" android:icon="@drawable/ic_saved" android:title="Saved"/>
+    <item android:id="@+id/nav_links" android:icon="@drawable/ic_links" android:title="Resources"/>
+</menu>
