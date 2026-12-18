@@ -187,7 +187,9 @@ class RowAdapter(private val ctx: Context, private val prefs: Prefs) : RecyclerV
 }
 
 fun openPlayer(ctx: Context, id: String) {
-    ctx.startActivity(Intent(ctx, PlayerActivity::class.java).putExtra("id", id))
+    // Reuse the open player (so two videos never play at once).
+    ctx.startActivity(Intent(ctx, PlayerActivity::class.java).putExtra("id", id)
+        .addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT))
 }
 
 fun openUrl(ctx: Context, url: String) {

@@ -18,6 +18,10 @@ then cybersecurity.
 - **Videos:** YouTube videos on help desk interview questions, tech interview tips, STAR, HR questions,
   cybersecurity internships, SOC interviews, resumes and mock interviews — played inside the app with
   saved videos, notes, watched marks and background playback (same player as HackerTube).
+- **🎧 Interview Tips (listen mode):** every help desk / tech interview tip video (help desk questions,
+  tech interview tips, HR & STAR, mock interviews, cyber interviews) as one playlist. Play all, shuffle or
+  only unwatched — it plays one after another in the background with the screen off, with Previous / Pause /
+  Next / Stop in the notification and a sleep timer.
 - **Resources:** job boards, internship sites, free interview practice tools and resume/pay research.
 
 ## How content is built

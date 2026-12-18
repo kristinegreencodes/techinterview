@@ -24,6 +24,11 @@ object PlaybackBus {
     var videoId: String? = null
     var title: String = ""
     var onStop: (() -> Unit)? = null
+    var onNext: (() -> Unit)? = null
+    var onPrev: (() -> Unit)? = null
+    /** Video ids of the Interview Tips playlist when listen mode is on, else null. */
+    var playlist: List<String>? = null
+    var playlistName: String = ""
 }
 
 /**
@@ -54,6 +59,8 @@ class PlaybackService : Service() {
                 val p = PlaybackBus.player
                 if (PlaybackBus.playing) p?.pause() else p?.play()
             }
+            ACTION_NEXT -> PlaybackBus.onNext?.invoke()
+            ACTION_PREV -> PlaybackBus.onPrev?.invoke()
             ACTION_STOP -> {
                 PlaybackBus.player?.pause()
                 PlaybackBus.onStop?.invoke()
@@ -91,27 +98,44 @@ class PlaybackService : Service() {
         val open = PendingIntent.getActivity(this, 1,
             Intent(this, PlayerActivity::class.java)
                 .putExtra("id", PlaybackBus.videoId)
+                .putExtra("from_notif", true)
                 .addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT or Intent.FLAG_ACTIVITY_SINGLE_TOP),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val toggle = PendingIntent.getService(this, 2, Intent(this, PlaybackService::class.java).setAction(ACTION_TOGGLE),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val stop = PendingIntent.getService(this, 3, Intent(this, PlaybackService::class.java).setAction(ACTION_STOP),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-        return NotificationCompat.Builder(this, CHANNEL)
+        val list = PlaybackBus.playlist
+        val b = NotificationCompat.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_notif)
             .setContentTitle(PlaybackBus.title.ifBlank { "HireReady" })
-            .setContentText(if (PlaybackBus.playing) "Playing · keeps going while you use other apps" else "Paused")
+            .setContentText(
+                (if (list != null) "🎧 ${PlaybackBus.playlistName} · " else "") +
+                    (if (PlaybackBus.playing) "Playing · keeps going while you use other apps" else "Paused"))
             .setContentIntent(open)
             .setOngoing(PlaybackBus.playing)
             .setOnlyAlertOnce(true)
             .setSilent(true)
             .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
             .setCategory(NotificationCompat.CATEGORY_TRANSPORT)
-            .addAction(if (PlaybackBus.playing) R.drawable.ic_pause else R.drawable.ic_play,
+        if (list != null) {
+            val prev = PendingIntent.getService(this, 4, Intent(this, PlaybackService::class.java).setAction(ACTION_PREV),
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            val next = PendingIntent.getService(this, 5, Intent(this, PlaybackService::class.java).setAction(ACTION_NEXT),
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            b.addAction(R.drawable.ic_prev, "Previous", prev)
+                .addAction(if (PlaybackBus.playing) R.drawable.ic_pause else R.drawable.ic_play,
+                    if (PlaybackBus.playing) "Pause" else "Play", toggle)
+                .addAction(R.drawable.ic_next, "Next", next)
+                .addAction(R.drawable.ic_close, "Stop", stop)
+                .setStyle(androidx.media.app.NotificationCompat.MediaStyle().setShowActionsInCompactView(0, 1, 2))
+        } else {
+            b.addAction(if (PlaybackBus.playing) R.drawable.ic_pause else R.drawable.ic_play,
                 if (PlaybackBus.playing) "Pause" else "Play", toggle)
-            .addAction(R.drawable.ic_close, "Stop", stop)
-            .setStyle(androidx.media.app.NotificationCompat.MediaStyle().setShowActionsInCompactView(0, 1))
-            .build()
+                .addAction(R.drawable.ic_close, "Stop", stop)
+                .setStyle(androidx.media.app.NotificationCompat.MediaStyle().setShowActionsInCompactView(0, 1))
+        }
+        return b.build()
     }
 
     private fun stopEverything() {
@@ -141,6 +165,8 @@ class PlaybackService : Service() {
         const val NOTIF_ID = 42
         const val ACTION_TOGGLE = "com.kristinegreen.techinterview.TOGGLE"
         const val ACTION_STOP = "com.kristinegreen.techinterview.STOP"
+        const val ACTION_NEXT = "com.kristinegreen.techinterview.NEXT"
+        const val ACTION_PREV = "com.kristinegreen.techinterview.PREV"
 
         /** Start or refresh the notification (call while the app is on screen or already running in the foreground). */
         @Volatile var instance: PlaybackService? = null

@@ -42,6 +42,16 @@ class PlayerActivity : AppCompatActivity() {
     private var failed = false
     private var playing = false
     private var inPip = false
+    private val handler = android.os.Handler(android.os.Looper.getMainLooper())
+    private var sleepAt = 0L
+    private val sleepRun = Runnable { player?.pause(); sleepAt = 0L; if (!inPip) render()
+        Toast.makeText(this, "Sleep timer: paused", Toast.LENGTH_SHORT).show() }
+
+    /** Listen mode = playing through the Interview Tips playlist. */
+    private val listMode get() = PlaybackBus.playlist != null
+    private var leave: String
+        get() = if (listMode) prefs.listenLeave else prefs.leaveMode
+        set(v) { if (listMode) prefs.listenLeave = v else prefs.leaveMode = v }
 
     private val askNotif = registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
@@ -56,9 +66,11 @@ class PlayerActivity : AppCompatActivity() {
         prefs = Prefs(this)
         video = Repo.video(intent.getStringExtra("id")!!)!!
         prefs.addHistory(video.id)
+        PlaybackBus.playlist = intent.getStringArrayListExtra("playlist")
+        PlaybackBus.playlistName = intent.getStringExtra("playlist_name") ?: "Interview Tips"
 
         findViewById<ImageButton>(R.id.back).setOnClickListener { finish() }
-        findViewById<TextView>(R.id.bar_title).text = Repo.course(video.courseId).name
+        setBarTitle()
 
         adapter = RowAdapter(this, prefs)
         adapter.onVideo = { v -> switchTo(v) }
@@ -96,20 +108,26 @@ class PlayerActivity : AppCompatActivity() {
                         setPlaying(false)
                         prefs.setWatched(video.id); prefs.setPosition(video.id, 0f)
                         val next = nextVideos().firstOrNull()
-                        if (prefs.autoplayNext && next != null) switchTo(next) else if (!inPip) render()
+                        if ((listMode || prefs.autoplayNext) && next != null) switchTo(next) else if (!inPip) render()
                     }
                     else -> {}
                 }
             }
             override fun onError(youTubePlayer: YouTubePlayer, error: PlayerConstants.PlayerError) {
                 failed = true; setPlaying(false); if (!inPip) render()
-                Toast.makeText(this@PlayerActivity,
+                if (listMode) {
+                    // Keep the playlist going in the background: skip videos that can't play in-app.
+                    val skipped = video.id
+                    handler.postDelayed({ if (video.id == skipped) playNext() }, 1500)
+                } else Toast.makeText(this@PlayerActivity,
                     "This video can't play inside the app. Tap “Open in YouTube”.", Toast.LENGTH_LONG).show()
             }
         })
 
         // Notification Stop button: pause and close the player.
         PlaybackBus.onStop = { runOnUiThread { playing = false; finish() } }
+        PlaybackBus.onNext = { runOnUiThread { playNext() } }
+        PlaybackBus.onPrev = { runOnUiThread { playPrev() } }
 
         if (Build.VERSION.SDK_INT >= 33 &&
             ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
@@ -122,7 +140,13 @@ class PlayerActivity : AppCompatActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         val id = intent.getStringExtra("id") ?: return
-        if (id != video.id) Repo.video(id)?.let { switchTo(it) }
+        if (!intent.getBooleanExtra("from_notif", false)) {
+            // A new choice from inside the app: listen mode only if it came with a playlist.
+            PlaybackBus.playlist = intent.getStringArrayListExtra("playlist")
+            PlaybackBus.playlistName = intent.getStringExtra("playlist_name") ?: "Interview Tips"
+            setBarTitle()
+        }
+        if (id != video.id) Repo.video(id)?.let { switchTo(it) } else render()
     }
 
     private fun setPlaying(p: Boolean) {
@@ -139,7 +163,23 @@ class PlayerActivity : AppCompatActivity() {
         return if (v.duration > 0 && p > v.duration - 30) 0f else p
     }
 
+    private fun setBarTitle() {
+        findViewById<TextView>(R.id.bar_title).text =
+            if (listMode) "🎧 ${PlaybackBus.playlistName}" else Repo.course(video.courseId).name
+    }
+
+    private fun playNext() { nextVideos().firstOrNull()?.let { switchTo(it) } }
+    private fun playPrev() {
+        val list = PlaybackBus.playlist ?: return
+        val i = list.indexOf(video.id)
+        if (i > 0) Repo.video(list[i - 1])?.let { switchTo(it) } else player?.seekTo(0f)
+    }
+
     private fun nextVideos(): List<Video> {
+        PlaybackBus.playlist?.let { list ->
+            val i = list.indexOf(video.id)
+            return list.drop(i + 1).mapNotNull { Repo.video(it) }
+        }
         val c = Repo.course(video.courseId)
         val topic = c.topics.firstOrNull { it.name == video.topic }
         val inTopic = topic?.videos ?: emptyList()
@@ -153,7 +193,7 @@ class PlayerActivity : AppCompatActivity() {
         video = v; failed = false; duration = 0f; lastSaved = 0f
         prefs.addHistory(v.id)
         PlaybackBus.videoId = v.id; PlaybackBus.title = v.title
-        findViewById<TextView>(R.id.bar_title).text = Repo.course(v.courseId).name
+        setBarTitle()
         player?.loadVideo(v.id, resumeAt(v))
         if (!inPip) {
             render()
@@ -168,16 +208,24 @@ class PlayerActivity : AppCompatActivity() {
         rows += Row.Header(v.title)
         rows += Row.Note(listOf(v.channel, fmtViews(v.views), fmtDuration(v.duration), "Topic: ${v.topic}")
             .filter { it.isNotBlank() }.joinToString(" · "))
-        if (failed) rows += Row.Note("⚠ The owner of this video doesn't allow it to play inside other apps. Open it in YouTube instead.")
+        if (failed) rows += Row.Note(if (listMode) "⚠ This video can't play inside the app — skipping to the next one…"
+            else "⚠ The owner of this video doesn't allow it to play inside other apps. Open it in YouTube instead.")
+        PlaybackBus.playlist?.let { list ->
+            rows += Row.Note("🎧 Listen mode · video ${list.indexOf(v.id) + 1} of ${list.size}. Keeps playing with the screen off — use the notification to pause or skip.")
+            rows += Row.Button("⏮ Previous") { playPrev() }
+            rows += Row.Button("⏭ Next video") { playNext() }
+        }
+        val left = if (sleepAt > 0) ((sleepAt - System.currentTimeMillis()) / 60000 + 1) else 0
+        rows += Row.Button(if (sleepAt > 0) "😴 Sleep timer: pauses in ~$left min (tap to change)" else "😴 Sleep timer: off") { cycleSleep() }
         if (pipSupported) rows += Row.Button("⧉ Pop out (floating mini-player)") { enterPip() }
         rows += Row.Button(
-            if (prefs.leaveMode == "pip") "When I leave the app: floating mini-player (tap to switch to audio only)"
+            if (leave == "pip") "When I leave the app: floating mini-player (tap to switch to audio only)"
             else "When I leave the app: keep playing audio only (tap to switch to mini-player)"
         ) {
-            prefs.leaveMode = if (prefs.leaveMode == "pip") "audio" else "pip"
+            leave = if (leave == "pip") "audio" else "pip"
             updatePipParams(); render()
         }
-        rows += Row.Button(if (prefs.autoplayNext) "Autoplay next video: ON" else "Autoplay next video: OFF") {
+        if (!listMode) rows += Row.Button(if (prefs.autoplayNext) "Autoplay next video: ON" else "Autoplay next video: OFF") {
             prefs.autoplayNext = !prefs.autoplayNext; render()
         }
         rows += Row.Button("Open in YouTube (full screen)") { openUrl(this, "https://www.youtube.com/watch?v=${v.id}") }
@@ -191,10 +239,23 @@ class PlayerActivity : AppCompatActivity() {
         rows += Row.Notes(v.id)
         val next = nextVideos()
         if (next.isNotEmpty()) {
-            rows += Row.Header("UP NEXT IN ${c.name.uppercase()}")
+            rows += Row.Header(if (listMode) "UP NEXT IN ${PlaybackBus.playlistName.uppercase()}" else "UP NEXT IN ${c.name.uppercase()}")
             next.take(25).forEach { rows += Row.VideoRow(it) }
         }
         adapter.rows = rows
+    }
+
+    private fun cycleSleep() {
+        val options = listOf(0, 15, 30, 60, 90)
+        val cur = if (sleepAt == 0L) 0 else options.drop(1).minByOrNull {
+            kotlin.math.abs(it * 60000L - (sleepAt - System.currentTimeMillis())) } ?: 0
+        val next = options[(options.indexOf(cur) + 1) % options.size]
+        handler.removeCallbacks(sleepRun)
+        if (next == 0) sleepAt = 0L else {
+            sleepAt = System.currentTimeMillis() + next * 60000L
+            handler.postDelayed(sleepRun, next * 60000L)
+        }
+        render()
     }
 
     // ---------- Picture-in-picture (floating mini-player) ----------
@@ -210,7 +271,7 @@ class PlayerActivity : AppCompatActivity() {
             .setAspectRatio(Rational(16, 9))
             .setActions(listOf(action))
         if (Build.VERSION.SDK_INT >= 31) {
-            b.setAutoEnterEnabled(playing && prefs.leaveMode == "pip")
+            b.setAutoEnterEnabled(playing && leave == "pip")
             b.setSeamlessResizeEnabled(true)
         }
         return b.build()
@@ -231,7 +292,7 @@ class PlayerActivity : AppCompatActivity() {
     override fun onUserLeaveHint() {
         super.onUserLeaveHint()
         // Android 12+ enters the mini-player automatically (setAutoEnterEnabled).
-        if (Build.VERSION.SDK_INT < 31 && playing && prefs.leaveMode == "pip") enterPip()
+        if (Build.VERSION.SDK_INT < 31 && playing && leave == "pip") enterPip()
     }
 
     override fun onPictureInPictureModeChanged(isInPictureInPictureMode: Boolean, newConfig: Configuration) {
@@ -272,8 +333,10 @@ class PlayerActivity : AppCompatActivity() {
 
     override fun onDestroy() {
         if (lastSaved > 0) prefs.setPosition(video.id, lastSaved)
+        handler.removeCallbacksAndMessages(null)
         if (isFinishing) {
             PlaybackBus.player = null; PlaybackBus.playing = false; PlaybackBus.onStop = null
+            PlaybackBus.onNext = null; PlaybackBus.onPrev = null; PlaybackBus.playlist = null
             PlaybackService.stop(this)
         }
         super.onDestroy()

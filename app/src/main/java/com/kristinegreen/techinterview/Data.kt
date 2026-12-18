@@ -138,6 +138,9 @@ class Prefs(ctx: Context) {
     var leaveMode: String
         get() = p.getString("leave_mode", "pip") ?: "pip"
         set(v) = p.edit().putString("leave_mode", v).apply()
+    var listenLeave: String
+        get() = p.getString("listen_leave", "audio") ?: "audio"
+        set(v) = p.edit().putString("listen_leave", v).apply()
     var autoplayNext: Boolean
         get() = p.getBoolean("autoplay_next", true)
         set(v) = p.edit().putBoolean("autoplay_next", v).apply()
@@ -162,4 +165,24 @@ fun fmtViews(v: Long): String = when {
 fun fmtHours(totalSec: Long): String {
     val h = totalSec / 3600.0
     return if (h >= 1) "%.0f hrs".format(h) else "${totalSec / 60} min"
+}
+
+/** "Interview Tips" listen-mode playlist: every video about passing help desk / tech interviews. */
+object Tips {
+    /** group name to course ids */
+    val groups = listOf(
+        "Help desk interviews" to listOf("helpdesk-qa", "helpdesk-tech", "helpdesk-scenarios", "customer-service"),
+        "Tech interview tips" to listOf("tech-interview-tips", "remote-interviews", "next-level-roles"),
+        "HR & STAR answers" to listOf("star-method", "hr-questions", "closing-interview"),
+        "Mock interviews" to listOf("mock-interviews"),
+        "Cyber interviews" to listOf("cyber-interview", "cyber-internship"),
+    )
+
+    fun videos(group: String? = null): List<Video> {
+        val ids = (if (group == null) groups else groups.filter { it.first == group }).flatMap { it.second }
+        val seen = HashSet<String>()
+        return ids.mapNotNull { id -> Repo.courses.firstOrNull { it.id == id } }
+            .flatMap { it.videos }
+            .filter { seen.add(it.id) }
+    }
 }

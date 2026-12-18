@@ -78,6 +78,9 @@ class MainActivity : AppCompatActivity() {
         rows += Row.Action("🎤", "Mock interview", "Timed practice — the interviewer reads questions aloud") {
             startActivity(Intent(this, MockActivity::class.java))
         }
+        rows += Row.Action("🎧", "Listen to interview tips", "Play all tip videos in the background, like a podcast") {
+            startActivity(Intent(this, ListenActivity::class.java))
+        }
         Practice.units.forEach { u ->
             rows += Row.UnitRow(u)
             u.lessons.forEachIndexed { i, l -> rows += Row.LessonRow(l, i) }
@@ -120,6 +123,9 @@ class MainActivity : AppCompatActivity() {
             "${prefs.watchedTotal()} watched · $done / ${tracks.size} tracks finished",
             if (tracks.isEmpty()) 0 else done * 100 / tracks.size
         )
+        rows += Row.Action("🎧", "Interview Tips — listen mode", "${Tips.videos().size} help desk & tech interview tip videos · plays in the background") {
+            startActivity(Intent(this, ListenActivity::class.java))
+        }
         if (tracks.isEmpty()) {
             rows += Row.Note("The video list is still being built. Update the app after the next GitHub build, or use the YouTube buttons in Resources.")
         }

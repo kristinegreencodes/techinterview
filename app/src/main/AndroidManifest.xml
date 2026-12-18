@@ -28,6 +28,7 @@
         <activity android:name=".LessonActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
         <activity android:name=".QuestionActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
         <activity android:name=".MockActivity" android:exported="false" />
+        <activity android:name=".ListenActivity" android:exported="false" />
         <activity android:name=".PlayerActivity" android:exported="false"
             android:supportsPictureInPicture="true"
             android:resizeableActivity="true"
