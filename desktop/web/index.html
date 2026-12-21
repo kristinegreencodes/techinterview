@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HireReady</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="logo"><img src="icon.png" alt=""><div><b>HireReady</b><small>Land your first tech job</small></div></div>
+  <input id="search" type="search" placeholder="Search questions, lessons &amp; videos…" autocomplete="off">
+  <nav>
+    <a href="#/" data-nav="practice">⭐ Practice</a>
+    <a href="#/mock" data-nav="mock">🎤 Mock interview</a>
+    <a href="#/answers" data-nav="answers">💬 Answers</a>
+    <a href="#/listen" data-nav="listen">🎧 Interview Tips</a>
+    <a href="#/videos" data-nav="videos">🎬 Videos</a>
+    <a href="#/saved" data-nav="saved">🔖 Saved</a>
+    <a href="#/resources" data-nav="resources">🔗 Resources</a>
+  </nav>
+  <div id="sideStats" class="stats"></div>
+</aside>
+<main id="main"></main>
+
+<!-- One player for the whole app: big on the watch page, a mini-player everywhere else. -->
+<div id="pbox" class="hidden">
+  <div id="pframe"><div id="ytp"></div></div>
+  <div id="pbar">
+    <div class="pt"><b id="ptitle"></b><small id="psub"></small></div>
+    <button id="pprev" title="Previous">⏮</button>
+    <button id="pplay" title="Play / pause">⏸</button>
+    <button id="pnext" title="Next">⏭</button>
+    <button id="popen" title="Open video page">⤢</button>
+    <button id="pclose" title="Stop">✕</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -33,3 +33,14 @@ then cybersecurity.
 ## Getting the APK
 Every push builds a signed APK. Download `HireReady.apk` from the [`apk` branch](../../tree/apk)
 and install it on your phone.
+
+## Linux (Kali) desktop app
+The same app for your PC lives in `desktop/` (Electron). Every push builds `.deb` packages and publishes them
+to the [`linux` branch](../../tree/linux):
+- `HireReady-1.1.0-amd64.deb` for normal Intel/AMD PCs
+- `HireReady-1.1.0-arm64.deb` for ARM machines
+
+Install: `sudo apt install ./HireReady-1.1.0-amd64.deb`, then open **HireReady** from the app menu (or run `hireready`).
+Read-aloud uses `espeak-ng` (installed automatically with the app).
+The one built-in player keeps playing as a mini-player while you use the rest of the app, and works with your
+keyboard's media keys and the desktop's media controls.

@@ -1,0 +1,38 @@
+{
+  "name": "hireready",
+  "productName": "HireReady",
+  "version": "1.1.0",
+  "description": "Land your first tech job: interview tip videos, STAR practice, answers and mock interviews",
+  "author": {
+    "name": "Kristine Green",
+    "email": "kristinegreenmedia@gmail.com"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:linux": "electron-builder --linux deb --x64 --arm64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.kristinegreen.hireready",
+    "productName": "HireReady",
+    "files": ["main.js", "preload.js", "web/**/*"],
+    "directories": { "output": "dist", "buildResources": "build" },
+    "linux": {
+      "target": ["deb"],
+      "icon": "build/icon.png",
+      "category": "Education",
+      "synopsis": "Interview prep for help desk, IT and cybersecurity jobs",
+      "maintainer": "Kristine Green <kristinegreenmedia@gmail.com>",
+      "artifactName": "HireReady-${version}-${arch}.${ext}"
+    },
+    "deb": {
+      "depends": ["libgtk-3-0", "libnotify4", "libnss3", "libxss1", "libxtst6", "xdg-utils",
+        "libatspi2.0-0", "libuuid1", "libsecret-1-0", "espeak-ng | speech-dispatcher | espeak"]
+    }
+  },
+  "homepage": "https://github.com/kristinegreencodes/techinterview"
+}
