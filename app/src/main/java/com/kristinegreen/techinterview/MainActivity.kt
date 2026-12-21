@@ -85,6 +85,15 @@ class MainActivity : AppCompatActivity() {
             rows += Row.UnitRow(u)
             u.lessons.forEachIndexed { i, l -> rows += Row.LessonRow(l, i) }
         }
+        rows += Row.Header("🔊 READ ALOUD")
+        rows += Row.Button(if (progress.autoRead) "🔊 Read lessons & answers aloud automatically: ON" else "🔇 Read aloud automatically: OFF") {
+            progress.autoRead = !progress.autoRead; render()
+        }
+        val speeds = listOf(0.8f to "Slow", 1.0f to "Normal", 1.2f to "Fast", 1.4f to "Faster")
+        val cur = speeds.indexOfFirst { kotlin.math.abs(it.first - progress.speechRate) < 0.05f }.coerceAtLeast(0)
+        rows += Row.Button("Voice speed: ${speeds[cur].second} (tap to change)") {
+            progress.speechRate = speeds[(cur + 1) % speeds.size].first; render()
+        }
         rows += Row.Note("Every lesson: learn → quiz → explanation. Missed questions come back at the end of the lesson so you master them.")
         return rows
     }

@@ -10,6 +10,7 @@ then cybersecurity.
   Units: How Tech Interviews Work · The STAR Method · Tell Me About Yourself · Common HR Questions ·
   Help Desk Technical · Customer Service Scenarios · Cybersecurity Interview Basics ·
   Landing a Cyber Internship · Closing the Interview.
+- **Read aloud by default:** text-to-speech automatically reads every lesson card, quiz, feedback, question and mock-interview tip. Turn it off or change the voice speed in the Practice tab (or long-press 🔊 in a lesson).
 - **Answers:** 46 common interview questions (HR, behavioral/STAR, help desk technical & scenarios,
   cybersecurity, internship). Each has *why they ask*, *how to answer*, an example answer, text-to-speech,
   and a box to write and save your own answer.

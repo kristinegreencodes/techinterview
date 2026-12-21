@@ -149,31 +149,44 @@ class Progress(ctx: Context) {
     var speechRate: Float
         get() = p.getFloat("speech_rate", 1.0f)
         set(v) = p.edit().putFloat("speech_rate", v).apply()
+
+    /** Text-to-speech reads lessons, questions and tips automatically (ON by default). */
+    var autoRead: Boolean
+        get() = p.getBoolean("auto_read", true)
+        set(v) = p.edit().putBoolean("auto_read", v).apply()
 }
 
 // ---------------------------------------------------------------- text to speech
 
 class Speaker(ctx: Context) {
     private var ready = false
-    private val rate = Progress(ctx).speechRate
+    private var pending: String? = null       // text asked for before the voice engine finished starting
+    private val progress = Progress(ctx)
     private lateinit var tts: TextToSpeech
 
     init {
         tts = TextToSpeech(ctx.applicationContext) { status ->
             if (status == TextToSpeech.SUCCESS) {
+                val r = tts.setLanguage(Locale.US)
+                if (r == TextToSpeech.LANG_MISSING_DATA || r == TextToSpeech.LANG_NOT_SUPPORTED) tts.setLanguage(Locale.ENGLISH)
+                tts.setSpeechRate(progress.speechRate)
                 ready = true
-                tts.language = Locale.US
-                tts.setSpeechRate(rate)
+                pending?.let { pending = null; speak(it) }
             }
         }
     }
 
     fun speak(text: String) {
-        if (!ready) return
-        val clean = html(text).toString().replace("•", "").replace("→", ", then ")
+        if (!ready) { pending = text; return }
+        val clean = html(text).toString().replace("•", "").replace("→", ", then ").replace("✓", "").replace("⭐", "")
+        tts.setSpeechRate(progress.speechRate)
         tts.speak(clean, TextToSpeech.QUEUE_FLUSH, null, "hr")
     }
-    fun stop() { if (ready) tts.stop() }
+
+    /** Speak only if automatic read-aloud is on (the default). */
+    fun auto(text: String) { if (progress.autoRead) speak(text) }
+
+    fun stop() { pending = null; if (ready) tts.stop() }
     fun shutdown() { tts.stop(); tts.shutdown() }
     val isReady get() = ready
 }

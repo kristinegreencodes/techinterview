@@ -33,6 +33,7 @@ class QuestionActivity : AppCompatActivity() {
         findViewById<ImageButton>(R.id.back).setOnClickListener { finish() }
         findViewById<ImageButton>(R.id.speak).setOnClickListener { speaker.speak(q.q) }
         build()
+        speaker.auto("${q.q}. How to answer: ${q.how}")
         val action = findViewById<MaterialButton>(R.id.action)
         action.backgroundTintList = ColorStateList.valueOf(col(R.color.accent))
         action.setTextColor(col(R.color.bg))
@@ -101,6 +102,7 @@ class QuestionActivity : AppCompatActivity() {
         reveal.setOnClickListener {
             content.removeView(reveal)
             section("Example answer", q.model)
+            speaker.auto("Example answer. ${q.model}")
             content.addView(label("Personalize it: swap in your own real stories, numbers and words. Practice until it sounds natural, not memorized.", 13f, col(R.color.muted)), lp(top = dp(8)))
         }
     }

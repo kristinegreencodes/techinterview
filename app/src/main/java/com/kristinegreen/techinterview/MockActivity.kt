@@ -62,6 +62,7 @@ class MockActivity : AppCompatActivity() {
         Practice.load(this)
         progress = Progress(this)
         speaker = Speaker(this)
+        readAloud = progress.autoRead
         content = findViewById(R.id.content)
         scroll = findViewById(R.id.scroll)
         action = findViewById(R.id.action)
@@ -111,7 +112,7 @@ class MockActivity : AppCompatActivity() {
         }
         content.addView(row, lp(top = dp(8)))
         val sw = MaterialSwitch(this).apply {
-            text = "Interviewer reads each question aloud"; isChecked = readAloud
+            text = "Read questions and tips aloud"; isChecked = readAloud
             setTextColor(col(R.color.text)); textSize = 15f
             setOnCheckedChangeListener { _, b -> readAloud = b }
         }
@@ -201,6 +202,7 @@ class MockActivity : AppCompatActivity() {
             content.addView(cb, lp(top = dp(2)))
         }
         scroll.scrollTo(0, 0)
+        if (readAloud) speaker.speak("${timeMsg.removePrefix("⏱ ")}. How to answer: ${q.how}. Example answer: ${q.model}")
         button(if (idx + 1 < set.size) "Next question ▶" else "See my results", col(R.color.good))
     }
 
@@ -223,6 +225,7 @@ class MockActivity : AppCompatActivity() {
             else -> "Good start. Rework your weakest answers in the Answers tab, then try another mock."
         }
         content.addView(label(msg, 15f).apply { gravity = Gravity.CENTER }, lp(top = dp(14)))
+        if (readAloud) speaker.speak("Your interview score is $total percent. $msg")
         content.addView(label("YOUR ANSWERS", 12f, col(R.color.accent), true), lp(top = dp(22)))
         set.forEachIndexed { i, q ->
             val s = scores.getOrElse(i) { 0 }
@@ -237,6 +240,7 @@ class MockActivity : AppCompatActivity() {
     }
 
     private fun onAction() {
+        speaker.stop()
         when (phase) {
             Phase.SETUP -> start()
             Phase.ASK -> review()

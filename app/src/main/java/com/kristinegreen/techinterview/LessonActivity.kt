@@ -56,7 +56,16 @@ class LessonActivity : AppCompatActivity() {
         bar = findViewById(R.id.progress)
         action = findViewById(R.id.action)
         findViewById<ImageButton>(R.id.close).setOnClickListener { askQuit() }
-        findViewById<ImageButton>(R.id.speak).setOnClickListener { speaker.speak(speakText) }
+        val spk = findViewById<ImageButton>(R.id.speak)
+        spk.alpha = if (progress.autoRead) 1f else 0.45f
+        spk.setOnClickListener { speaker.speak(speakText) }
+        spk.setOnLongClickListener {
+            progress.autoRead = !progress.autoRead
+            spk.alpha = if (progress.autoRead) 1f else 0.45f
+            if (!progress.autoRead) speaker.stop() else speaker.speak(speakText)
+            android.widget.Toast.makeText(this, if (progress.autoRead) "🔊 Read aloud automatically: ON" else "🔇 Read aloud automatically: OFF (tap 🔊 to hear a card)", android.widget.Toast.LENGTH_SHORT).show()
+            true
+        }
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() = askQuit()
         })
@@ -106,6 +115,7 @@ class LessonActivity : AppCompatActivity() {
                 content.addView(label(html(s.body), 17f), lp(top = dp(14)))
                 speakText = "${s.title}. ${s.body}"
                 setButton("Continue", true)
+                speaker.auto(speakText)
             }
             is Step.Mcq -> {
                 kicker(if (again) "Try again" else "Choose the best answer")
@@ -121,13 +131,15 @@ class LessonActivity : AppCompatActivity() {
                 paintOptions()
                 speakText = s.q + ". " + s.options.mapIndexed { i, o -> "Option ${i + 1}: $o" }.joinToString(". ")
                 setButton("Check", false)
+                speaker.auto(speakText)
             }
             is Step.Order -> {
                 kicker(if (again) "Try again" else "Tap the pieces in order")
                 heading(s.q)
                 pool += s.items.shuffled().let { if (it == s.items && it.size > 1) it.reversed() else it }
-                speakText = s.q
+                speakText = s.q + ". Tap the pieces in the right order."
                 drawOrder()
+                speaker.auto(speakText)
             }
             is Step.Write -> {
                 kicker("Your turn — write your answer")
@@ -148,8 +160,9 @@ class LessonActivity : AppCompatActivity() {
                 editor = e
                 content.addView(e, lp(top = dp(14)))
                 content.addView(label("Tip: say it out loud too — interviews are spoken, not written.", 13f, col(R.color.muted)), lp(top = dp(8)))
-                speakText = s.q
+                speakText = s.q + ". " + s.hints.joinToString(". ")
                 setButton("Compare with example", true)
+                speaker.auto(speakText)
             }
         }
     }
@@ -212,6 +225,7 @@ class LessonActivity : AppCompatActivity() {
         if (body.isNotEmpty()) panel.addView(label(body, 15f), lp(top = dp(6)))
         content.addView(panel, lp(top = dp(18)))
         speakText = "$title. $body"
+        speaker.auto(speakText)
         scroll.post { scroll.smoothScrollTo(0, panel.top) }
         setButton("Continue", true, fg.takeIf { good != null } ?: col(R.color.accent))
     }
@@ -298,7 +312,8 @@ class LessonActivity : AppCompatActivity() {
             else -> "Good effort. Replay this lesson tomorrow to lock it in."
         }
         content.addView(label(msg, 15f, col(R.color.text)).apply { gravity = Gravity.CENTER }, lp(top = dp(22)))
-        speakText = "Lesson complete. $msg"
+        speakText = "Lesson complete. You earned $xp X P. $msg"
+        speaker.auto(speakText)
         setButton("Continue", true, col(R.color.good))
     }
 }
